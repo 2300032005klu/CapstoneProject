@@ -1,0 +1,340 @@
+{
+  "cases": [
+    {
+      "case_id": "TEST-AC-01",
+      "expected_vulnerable": true,
+      "observed_detected": true,
+      "classification": "TP"
+    },
+    {
+      "case_id": "TEST-AC-02",
+      "expected_vulnerable": false,
+      "observed_detected": false,
+      "classification": "TN"
+    },
+    {
+      "case_id": "TEST-AC-03",
+      "expected_vulnerable": false,
+      "observed_detected": false,
+      "classification": "TN"
+    },
+    {
+      "case_id": "TEST-AC-04",
+      "expected_vulnerable": false,
+      "observed_detected": false,
+      "classification": "TN"
+    },
+    {
+      "case_id": "TEST-AC-05",
+      "expected_vulnerable": true,
+      "observed_detected": true,
+      "classification": "TP"
+    },
+    {
+      "case_id": "TEST-AC-06",
+      "expected_vulnerable": false,
+      "observed_detected": false,
+      "classification": "TN"
+    },
+    {
+      "case_id": "TEST-INJ-01",
+      "expected_vulnerable": true,
+      "observed_detected": true,
+      "classification": "TP"
+    },
+    {
+      "case_id": "TEST-INJ-02",
+      "expected_vulnerable": false,
+      "observed_detected": false,
+      "classification": "TN"
+    },
+    {
+      "case_id": "TEST-INJ-03",
+      "expected_vulnerable": false,
+      "observed_detected": false,
+      "classification": "TN"
+    },
+    {
+      "case_id": "TEST-INJ-04",
+      "expected_vulnerable": false,
+      "observed_detected": false,
+      "classification": "TN"
+    },
+    {
+      "case_id": "TEST-INJ-05",
+      "expected_vulnerable": true,
+      "observed_detected": true,
+      "classification": "TP"
+    },
+    {
+      "case_id": "TEST-INJ-06",
+      "expected_vulnerable": false,
+      "observed_detected": false,
+      "classification": "TN"
+    },
+    {
+      "case_id": "TEST-XSS-01",
+      "expected_vulnerable": true,
+      "observed_detected": true,
+      "classification": "TP"
+    },
+    {
+      "case_id": "TEST-XSS-02",
+      "expected_vulnerable": false,
+      "observed_detected": false,
+      "classification": "TN"
+    },
+    {
+      "case_id": "TEST-XSS-03",
+      "expected_vulnerable": false,
+      "observed_detected": false,
+      "classification": "TN"
+    },
+    {
+      "case_id": "TEST-XSS-04",
+      "expected_vulnerable": false,
+      "observed_detected": false,
+      "classification": "TN"
+    },
+    {
+      "case_id": "TEST-XSS-05",
+      "expected_vulnerable": false,
+      "observed_detected": false,
+      "classification": "TN"
+    },
+    {
+      "case_id": "TEST-XSS-06",
+      "expected_vulnerable": true,
+      "observed_detected": true,
+      "classification": "TP"
+    }
+  ],
+  "counts": {
+    "TP": 6,
+    "FP": 0,
+    "TN": 12,
+    "FN": 0,
+    "INCOMPLETE": 0
+  },
+  "known_vulnerable_cases": 6,
+  "known_safe_cases": 12,
+  "detection_coverage": 1.0,
+  "false_positive_rate": 0.0,
+  "scope": "Only these versioned local fixtures; not a general accuracy or acceptance claim.",
+  "checked_at": "2026-10-07T13:00:47.190515+00:00",
+  "transport": "HTTP",
+  "scan_status": "COMPLETED",
+  "scan_error": null,
+  "pages": 13,
+  "forms": 12,
+  "requests": 193,
+  "finding_count": 6,
+  "external_target_rejected": true,
+  "per_category": {
+    "xss": {
+      "cases": [
+        {
+          "case_id": "TEST-XSS-01",
+          "expected_vulnerable": true,
+          "observed_detected": true,
+          "classification": "TP"
+        },
+        {
+          "case_id": "TEST-XSS-02",
+          "expected_vulnerable": false,
+          "observed_detected": false,
+          "classification": "TN"
+        },
+        {
+          "case_id": "TEST-XSS-03",
+          "expected_vulnerable": false,
+          "observed_detected": false,
+          "classification": "TN"
+        },
+        {
+          "case_id": "TEST-XSS-04",
+          "expected_vulnerable": false,
+          "observed_detected": false,
+          "classification": "TN"
+        },
+        {
+          "case_id": "TEST-XSS-05",
+          "expected_vulnerable": false,
+          "observed_detected": false,
+          "classification": "TN"
+        },
+        {
+          "case_id": "TEST-XSS-06",
+          "expected_vulnerable": true,
+          "observed_detected": true,
+          "classification": "TP"
+        }
+      ],
+      "counts": {
+        "TP": 2,
+        "FP": 0,
+        "TN": 4,
+        "FN": 0,
+        "INCOMPLETE": 0
+      },
+      "known_vulnerable_cases": 2,
+      "known_safe_cases": 4,
+      "detection_coverage": 1.0,
+      "false_positive_rate": 0.0,
+      "scope": "Only these versioned local fixtures; not a general accuracy or acceptance claim."
+    },
+    "sqli": {
+      "cases": [
+        {
+          "case_id": "TEST-INJ-01",
+          "expected_vulnerable": true,
+          "observed_detected": true,
+          "classification": "TP"
+        },
+        {
+          "case_id": "TEST-INJ-02",
+          "expected_vulnerable": false,
+          "observed_detected": false,
+          "classification": "TN"
+        },
+        {
+          "case_id": "TEST-INJ-03",
+          "expected_vulnerable": false,
+          "observed_detected": false,
+          "classification": "TN"
+        },
+        {
+          "case_id": "TEST-INJ-04",
+          "expected_vulnerable": false,
+          "observed_detected": false,
+          "classification": "TN"
+        },
+        {
+          "case_id": "TEST-INJ-05",
+          "expected_vulnerable": true,
+          "observed_detected": true,
+          "classification": "TP"
+        },
+        {
+          "case_id": "TEST-INJ-06",
+          "expected_vulnerable": false,
+          "observed_detected": false,
+          "classification": "TN"
+        }
+      ],
+      "counts": {
+        "TP": 2,
+        "FP": 0,
+        "TN": 4,
+        "FN": 0,
+        "INCOMPLETE": 0
+      },
+      "known_vulnerable_cases": 2,
+      "known_safe_cases": 4,
+      "detection_coverage": 1.0,
+      "false_positive_rate": 0.0,
+      "scope": "Only these versioned local fixtures; not a general accuracy or acceptance claim."
+    },
+    "access": {
+      "cases": [
+        {
+          "case_id": "TEST-AC-01",
+          "expected_vulnerable": true,
+          "observed_detected": true,
+          "classification": "TP"
+        },
+        {
+          "case_id": "TEST-AC-02",
+          "expected_vulnerable": false,
+          "observed_detected": false,
+          "classification": "TN"
+        },
+        {
+          "case_id": "TEST-AC-03",
+          "expected_vulnerable": false,
+          "observed_detected": false,
+          "classification": "TN"
+        },
+        {
+          "case_id": "TEST-AC-04",
+          "expected_vulnerable": false,
+          "observed_detected": false,
+          "classification": "TN"
+        },
+        {
+          "case_id": "TEST-AC-05",
+          "expected_vulnerable": true,
+          "observed_detected": true,
+          "classification": "TP"
+        },
+        {
+          "case_id": "TEST-AC-06",
+          "expected_vulnerable": false,
+          "observed_detected": false,
+          "classification": "TN"
+        }
+      ],
+      "counts": {
+        "TP": 2,
+        "FP": 0,
+        "TN": 4,
+        "FN": 0,
+        "INCOMPLETE": 0
+      },
+      "known_vulnerable_cases": 2,
+      "known_safe_cases": 4,
+      "detection_coverage": 1.0,
+      "false_positive_rate": 0.0,
+      "scope": "Only these versioned local fixtures; not a general accuracy or acceptance claim."
+    }
+  },
+  "severity_checks": [
+    {
+      "case_id": "TEST-AC-01",
+      "expected": "High",
+      "observed": [
+        "High"
+      ]
+    },
+    {
+      "case_id": "TEST-AC-05",
+      "expected": "High",
+      "observed": [
+        "High"
+      ]
+    },
+    {
+      "case_id": "TEST-INJ-01",
+      "expected": "High",
+      "observed": [
+        "High"
+      ]
+    },
+    {
+      "case_id": "TEST-INJ-05",
+      "expected": "High",
+      "observed": [
+        "High"
+      ]
+    },
+    {
+      "case_id": "TEST-XSS-01",
+      "expected": "High",
+      "observed": [
+        "High"
+      ]
+    },
+    {
+      "case_id": "TEST-XSS-06",
+      "expected": "High",
+      "observed": [
+        "High"
+      ]
+    }
+  ],
+  "html_pdf_verified": true,
+  "report_ownership_verified": true,
+  "database_verified": true,
+  "dataset_version": "CYBER19-local-v2",
+  "manifest_sha256": "b4a7e32c74c9d9e7de0d6e3f52bc6ea74e53890274f8538ad6b4e2b51bc2bbc3"
+}

@@ -1,0 +1,2 @@
+-r requirements.txt
+-r ../test-vulnerable-app/requirements.txt

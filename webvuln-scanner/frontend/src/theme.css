@@ -1,0 +1,71 @@
+:root {
+  color-scheme: light;
+  --color-bg: #F4F7FB;
+  --color-card: #FFFFFF;
+  --color-sidebar: #101827;
+  --color-sidebar-secondary: #1E293B;
+  --color-brand: #3F6212;
+  --color-accent: #A3E635;
+  --color-accent-soft: #F1F8E8;
+  --color-accent-green: #198754;
+  --color-accent-green-soft: #EAF6EE;
+  --color-accent-yellow: #D9A514;
+  --color-accent-yellow-soft: #FFF6D8;
+  --color-ink-strong: #0B1110;
+  --color-text: #172033;
+  --color-muted: #64748B;
+  --color-border: #E2E8F0;
+  --color-hover: #F1F5F9;
+  --color-critical: #B91C1C;
+  --color-high: #EA580C;
+  --color-medium: var(--color-accent-yellow);
+  --color-low: var(--color-accent-green);
+  --color-informational: #64748B;
+  --color-success: var(--color-accent-green);
+  --color-running: #2563EB;
+  --color-failed: #DC2626;
+  --font-heading: "Space Grotesk", "Inter", system-ui, sans-serif;
+  --font-body: "Inter", system-ui, sans-serif;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --shadow-card: 0 2px 8px rgb(23 32 51 / 4%), 0 14px 32px rgb(23 32 51 / 3%);
+  --shadow-popover: 0 18px 50px rgb(16 24 39 / 16%);
+  --ease-ui: 160ms ease;
+
+  --ink: var(--color-text);
+  --muted: var(--color-muted);
+  --line: var(--color-border);
+  --purple: var(--color-brand);
+  --nav: var(--color-sidebar);
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --color-bg: #070B08;
+  --color-card: #101810;
+  --color-sidebar: #080C09;
+  --color-sidebar-secondary: #151F15;
+  --color-brand: #A3E635;
+  --color-accent: #B8F34A;
+  --color-accent-soft: #263515;
+  --color-accent-green: #4ADE80;
+  --color-accent-green-soft: #163729;
+  --color-accent-yellow: #FACC15;
+  --color-accent-yellow-soft: #3B3215;
+  --color-ink-strong: #060B08;
+  --color-text: #E8F0E3;
+  --color-muted: #A2AD9D;
+  --color-border: #283626;
+  --color-hover: #192418;
+  --color-critical: #F87171;
+  --color-high: #FB923C;
+  --color-medium: var(--color-accent-yellow);
+  --color-low: var(--color-accent-green);
+  --color-informational: #94A3B8;
+  --color-success: var(--color-accent-green);
+  --color-running: #60A5FA;
+  --color-failed: #F87171;
+  --shadow-card: 0 2px 8px rgb(0 0 0 / 14%), 0 14px 32px rgb(0 0 0 / 12%);
+  --shadow-popover: 0 18px 50px rgb(0 0 0 / 42%);
+}

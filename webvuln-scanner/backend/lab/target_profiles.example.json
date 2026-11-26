@@ -1,0 +1,14 @@
+{
+  "capstone": {
+    "origin": "http://127.0.0.1:5010",
+    "primary_identity": "user_a",
+    "identities": {
+      "user_a": {"identity_id":"1","username_env":"LAB_USER_A","password_env":"LAB_PASSWORD_A"},
+      "user_b": {"identity_id":"2","username_env":"LAB_USER_B","password_env":"LAB_PASSWORD_B"}
+    },
+    "access_checks": [
+      {"case_id":"TEST-AC-01","requester":"user_a","owner":"user_b","own_path":"/ac/vulnerable/1","resource_path":"/ac/vulnerable/2","own_resource_id":"1","resource_id":"2","protected_marker":"LAB_PRIVATE_RESOURCE_2"},
+      {"case_id":"TEST-AC-02","requester":"user_a","owner":"user_b","own_path":"/ac/safe/1","resource_path":"/ac/safe/2","own_resource_id":"1","resource_id":"2","protected_marker":"LAB_PRIVATE_RESOURCE_2"}
+    ]
+  }
+}

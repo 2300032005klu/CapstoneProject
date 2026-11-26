@@ -1,0 +1,13 @@
+{
+  "status": "COMPLETED",
+  "summary": "Live ZAP comparison: 4 TP, 1 FP, 7 TN, 0 FN, 0 INCOMPLETE. Six access-control cases are unsupported by this protocol. Local fixtures only; no general superiority claim.",
+  "checked_at": "2026-10-07T15:42:40.427499+00:00",
+  "manifest_sha256": "b4a7e32c74c9d9e7de0d6e3f52bc6ea74e53890274f8538ad6b4e2b51bc2bbc3",
+  "counts": {
+    "UNSUPPORTED": 6,
+    "TP": 4,
+    "TN": 7,
+    "FP": 1
+  },
+  "source_report_sha256": "fe999fb377dd3a4172d55f6b0460e1232e57e0489fd0798ff9059a128b8acd2d"
+}

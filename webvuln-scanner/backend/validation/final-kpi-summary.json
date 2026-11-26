@@ -1,0 +1,206 @@
+{
+  "generated_at": "2026-10-07T15:47:30.091067+00:00",
+  "dataset_version": "CYBER19-local-v2",
+  "scope": "Regression evaluation set: six existing development cases and twelve additional cases; not an independently held-out acceptance corpus. No detector tuning after freeze.",
+  "counts": {
+    "TP": 6,
+    "FP": 0,
+    "TN": 12,
+    "FN": 0,
+    "INCOMPLETE": 0
+  },
+  "sources": {
+    "evaluation": {
+      "path": "D:\\project\\webvuln-scanner\\webvuln-scanner\\backend\\validation\\o5\\frozen-evaluation.json",
+      "sha256": "c8d4b9699506a79c3ebc2070510fbceada149f0317e43bb40cc9456f404f11b3"
+    },
+    "junit": {
+      "path": "D:\\project\\webvuln-scanner\\webvuln-scanner\\backend\\validation\\pytest-results.xml",
+      "sha256": "55b2f975021ba4cfb43613962aff77750eed8022bb163f3568fb43fccb08ed7e"
+    },
+    "review": {
+      "path": "D:\\project\\webvuln-scanner\\webvuln-scanner\\backend\\validation\\o3\\remediation-review.csv",
+      "sha256": "b8c409d76b2800125ec924c9206a680f29215c51025c0b377b0602e379884b14"
+    },
+    "recovery": {
+      "path": "D:\\project\\webvuln-scanner\\webvuln-scanner\\backend\\validation\\recovery\\trials.json",
+      "sha256": "1443b413945a989297cb086052b7b5467d855082068417dcdb5874b3afb86cc4"
+    },
+    "manifest": {
+      "path": "D:\\project\\webvuln-scanner\\webvuln-scanner\\backend\\lab\\frozen-v2.json",
+      "sha256": "b4a7e32c74c9d9e7de0d6e3f52bc6ea74e53890274f8538ad6b4e2b51bc2bbc3"
+    }
+  },
+  "kpi_1": {
+    "name": "Detection recall",
+    "value": 1.0,
+    "formula": "TP / (TP + FN)",
+    "status": "MEASURED LOCAL FIXTURES"
+  },
+  "kpi_2": {
+    "name": "False-positive rate",
+    "value": 0.0,
+    "formula": "FP / (FP + TN)",
+    "status": "MEASURED LOCAL FIXTURES"
+  },
+  "kpi_3": {
+    "status": "PENDING INDEPENDENT REVIEW",
+    "reviewed_entries": 0,
+    "required_entries": 3,
+    "value": null,
+    "criterion_means": null,
+    "acceptance": "Requires independent signature and supervisor-approved threshold; calculation does not certify independence."
+  },
+  "kpi_4": {
+    "status": "MEASURED BOUNDED ASSERTIONS",
+    "value": 0,
+    "failed_mapped_tests": 0,
+    "mapped_tests": 4,
+    "scope": "Failed unauthorised-target and authentication-boundary regression tests; a proxy for observed unsafe outcomes, not an incident count or universal safety proof."
+  },
+  "kpi_5": {
+    "status": "NOT MEASURED / REQUIRES APPROVED DEFINITION",
+    "value": null
+  },
+  "kpi_6": {
+    "trials": 30,
+    "failures": 0,
+    "p50_ms": 8.81205,
+    "p95_ms": 10.298034999999999,
+    "p99_ms": 15.094105000000004,
+    "measured_at": "2026-09-21T13:23:53.708462+00:00",
+    "scope": "Startup database reconciliation only, excluding process startup; one interrupted job per trial, local SQLite.",
+    "boundary": "Database/startup reconciliation only; excludes process boot and complete host/network disaster recovery.",
+    "percentile_method": "Linear interpolation of raw sorted durations"
+  },
+  "negative_campaign": {
+    "checked_at": "2026-10-07T15:47:30.091067+00:00",
+    "source": "D:\\project\\webvuln-scanner\\webvuln-scanner\\backend\\validation\\pytest-results.xml",
+    "source_sha256": "55b2f975021ba4cfb43613962aff77750eed8022bb163f3568fb43fccb08ed7e",
+    "conditions": [
+      {
+        "condition": "unauthorised_target",
+        "status": "PASS",
+        "missing": [],
+        "tests": [
+          {
+            "name": "test_auth_scope_validation_and_limits",
+            "outcome": "PASS"
+          }
+        ]
+      },
+      {
+        "condition": "safe_false_positive_controls",
+        "status": "PASS",
+        "missing": [],
+        "tests": [
+          {
+            "name": "test_xss_inert_or_escaped_contexts_are_not_findings[<!-- {probe} -->]",
+            "outcome": "PASS"
+          },
+          {
+            "name": "test_xss_inert_or_escaped_contexts_are_not_findings[<textarea>{probe}</textarea>]",
+            "outcome": "PASS"
+          },
+          {
+            "name": "test_xss_inert_or_escaped_contexts_are_not_findings[<title>{probe}</title>]",
+            "outcome": "PASS"
+          },
+          {
+            "name": "test_xss_inert_or_escaped_contexts_are_not_findings[<script>var text = \"{probe}\";</script>]",
+            "outcome": "PASS"
+          },
+          {
+            "name": "test_xss_inert_or_escaped_contexts_are_not_findings[<style>{probe}</style>]",
+            "outcome": "PASS"
+          },
+          {
+            "name": "test_xss_inert_or_escaped_contexts_are_not_findings[<template>{probe}</template>]",
+            "outcome": "PASS"
+          },
+          {
+            "name": "test_xss_inert_or_escaped_contexts_are_not_findings[<noscript>{probe}</noscript>]",
+            "outcome": "PASS"
+          },
+          {
+            "name": "test_xss_inert_or_escaped_contexts_are_not_findings[<div data-text=\"{tag}\"></div>]",
+            "outcome": "PASS"
+          },
+          {
+            "name": "test_xss_inert_or_escaped_contexts_are_not_findings[<p>&lt;XSS_TEST_FIXED&gt;</p>]",
+            "outcome": "PASS"
+          },
+          {
+            "name": "test_injection_negative_evidence[changed_only]",
+            "outcome": "PASS"
+          },
+          {
+            "name": "test_injection_negative_evidence[generic_error]",
+            "outcome": "PASS"
+          },
+          {
+            "name": "test_injection_negative_evidence[baseline_error]",
+            "outcome": "PASS"
+          },
+          {
+            "name": "test_injection_negative_evidence[transient_error]",
+            "outcome": "PASS"
+          },
+          {
+            "name": "test_injection_negative_evidence[control_error]",
+            "outcome": "PASS"
+          }
+        ]
+      },
+      {
+        "condition": "incomplete_coverage",
+        "status": "PASS",
+        "missing": [],
+        "tests": [
+          {
+            "name": "test_access_control_bad_owner_baseline_is_incomplete",
+            "outcome": "PASS"
+          },
+          {
+            "name": "test_denied_csrf_replay_is_incomplete",
+            "outcome": "PASS"
+          },
+          {
+            "name": "test_evaluation_detects_false_results_and_incomplete_work",
+            "outcome": "PASS"
+          }
+        ]
+      },
+      {
+        "condition": "authentication_boundary",
+        "status": "PASS",
+        "missing": [],
+        "tests": [
+          {
+            "name": "test_missing_credentials_fails_without_password_in_error",
+            "outcome": "PASS"
+          },
+          {
+            "name": "test_auth_headers_never_follow_external_redirect",
+            "outcome": "PASS"
+          },
+          {
+            "name": "test_history_summary_and_owned_reports",
+            "outcome": "PASS"
+          }
+        ]
+      },
+      {
+        "condition": "restart_recovery",
+        "status": "PASS",
+        "missing": [],
+        "tests": [
+          {
+            "name": "test_restart_recovers_running_scan_and_keeps_findings",
+            "outcome": "PASS"
+          }
+        ]
+      }
+    ]
+  }
+}

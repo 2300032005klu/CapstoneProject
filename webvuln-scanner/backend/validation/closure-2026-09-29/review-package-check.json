@@ -1,0 +1,21 @@
+{
+  "checked_at": "2026-09-29T03:48:59.335175+00:00",
+  "package_status": "PASS",
+  "independent_review_status": "PENDING",
+  "guidance_rows": 3,
+  "guidance_matches_current_implementation": true,
+  "all_scores_reviewers_rationales_blank": true,
+  "rubric_criteria": [
+    "correctness",
+    "relevance",
+    "actionability",
+    "specificity"
+  ],
+  "completed_destination": "backend/validation/o3/completed/<YYYY-MM-DD>-<reviewer>/",
+  "required_files": [
+    "INDEX.md",
+    "remediation-review.csv",
+    "signed faculty form",
+    "supporting review notes"
+  ]
+}

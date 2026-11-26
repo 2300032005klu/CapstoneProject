@@ -1,0 +1,13 @@
+{
+  "checked_at": "2026-09-29T03:48:59.335175+00:00",
+  "status": "PASS",
+  "launcher_exit_code": 0,
+  "launcher_final_message": "Temporary UI, API, and fixture services stopped.",
+  "observed_ports_closed": {
+    "62226": true,
+    "62228": true
+  },
+  "browser_tab_closed": true,
+  "independent_fixture_validation_exit_code": 0,
+  "cleanup_method": "Launcher terminates/waits for both API and Vite child processes, closes the fixture server and removes temporary database/profile files."
+}

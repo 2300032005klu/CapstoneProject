@@ -1,0 +1,395 @@
+{
+  "origin": "http://127.0.0.1:61504",
+  "manifest_sha256": "b4a7e32c74c9d9e7de0d6e3f52bc6ea74e53890274f8538ad6b4e2b51bc2bbc3",
+  "zap_version": "2.17.0",
+  "reviewer": "Automated fixture response instrumentation; independent review pending",
+  "cases": {
+    "TEST-XSS-01": {
+      "status": "COMPLETED",
+      "authenticated": true,
+      "csrf_validated": true,
+      "active_requests": 2,
+      "accepted_requests": 2,
+      "status_counts": {
+        "200": 2
+      },
+      "notes": "CSRF is not applicable to GET XSS forms; POST probes require authenticated, non-denied fixture responses. 500 may be intentional fixture behavior.",
+      "scan_id": "0",
+      "progress": {
+        "scanProgress": [
+          "http://127.0.0.1:61504",
+          {
+            "HostProcess": [
+              {
+                "Plugin": [
+                  "Cross Site Scripting (Reflected)",
+                  "40012",
+                  "release",
+                  "Complete",
+                  "178",
+                  "2",
+                  "1"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "TEST-XSS-02": {
+      "status": "COMPLETED",
+      "authenticated": true,
+      "csrf_validated": true,
+      "active_requests": 6,
+      "accepted_requests": 6,
+      "status_counts": {
+        "200": 6
+      },
+      "notes": "CSRF is not applicable to GET XSS forms; POST probes require authenticated, non-denied fixture responses. 500 may be intentional fixture behavior.",
+      "scan_id": "1",
+      "progress": {
+        "scanProgress": [
+          "http://127.0.0.1:61504",
+          {
+            "HostProcess": [
+              {
+                "Plugin": [
+                  "Cross Site Scripting (Reflected)",
+                  "40012",
+                  "release",
+                  "Complete",
+                  "382",
+                  "6",
+                  "0"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "TEST-XSS-03": {
+      "status": "COMPLETED",
+      "authenticated": true,
+      "csrf_validated": true,
+      "active_requests": 5,
+      "accepted_requests": 5,
+      "status_counts": {
+        "200": 5
+      },
+      "notes": "CSRF is not applicable to GET XSS forms; POST probes require authenticated, non-denied fixture responses. 500 may be intentional fixture behavior.",
+      "scan_id": "2",
+      "progress": {
+        "scanProgress": [
+          "http://127.0.0.1:61504",
+          {
+            "HostProcess": [
+              {
+                "Plugin": [
+                  "Cross Site Scripting (Reflected)",
+                  "40012",
+                  "release",
+                  "Complete",
+                  "317",
+                  "5",
+                  "0"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "TEST-XSS-04": {
+      "status": "COMPLETED",
+      "authenticated": true,
+      "csrf_validated": true,
+      "active_requests": 5,
+      "accepted_requests": 5,
+      "status_counts": {
+        "200": 5
+      },
+      "notes": "CSRF is not applicable to GET XSS forms; POST probes require authenticated, non-denied fixture responses. 500 may be intentional fixture behavior.",
+      "scan_id": "3",
+      "progress": {
+        "scanProgress": [
+          "http://127.0.0.1:61504",
+          {
+            "HostProcess": [
+              {
+                "Plugin": [
+                  "Cross Site Scripting (Reflected)",
+                  "40012",
+                  "release",
+                  "Complete",
+                  "311",
+                  "5",
+                  "0"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "TEST-XSS-05": {
+      "status": "COMPLETED",
+      "authenticated": true,
+      "csrf_validated": true,
+      "active_requests": 9,
+      "accepted_requests": 9,
+      "status_counts": {
+        "200": 9
+      },
+      "notes": "CSRF is not applicable to GET XSS forms; POST probes require authenticated, non-denied fixture responses. 500 may be intentional fixture behavior.",
+      "scan_id": "4",
+      "progress": {
+        "scanProgress": [
+          "http://127.0.0.1:61504",
+          {
+            "HostProcess": [
+              {
+                "Plugin": [
+                  "Cross Site Scripting (Reflected)",
+                  "40012",
+                  "release",
+                  "Complete",
+                  "569",
+                  "9",
+                  "0"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "TEST-XSS-06": {
+      "status": "COMPLETED",
+      "authenticated": true,
+      "csrf_validated": true,
+      "active_requests": 2,
+      "accepted_requests": 2,
+      "status_counts": {
+        "200": 2
+      },
+      "notes": "CSRF is not applicable to GET XSS forms; POST probes require authenticated, non-denied fixture responses. 500 may be intentional fixture behavior.",
+      "scan_id": "5",
+      "progress": {
+        "scanProgress": [
+          "http://127.0.0.1:61504",
+          {
+            "HostProcess": [
+              {
+                "Plugin": [
+                  "Cross Site Scripting (Reflected)",
+                  "40012",
+                  "release",
+                  "Complete",
+                  "132",
+                  "2",
+                  "1"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "TEST-INJ-01": {
+      "status": "COMPLETED",
+      "authenticated": true,
+      "csrf_validated": true,
+      "active_requests": 2,
+      "accepted_requests": 2,
+      "status_counts": {
+        "500": 1,
+        "200": 1
+      },
+      "notes": "CSRF is not applicable to GET XSS forms; POST probes require authenticated, non-denied fixture responses. 500 may be intentional fixture behavior.",
+      "scan_id": "6",
+      "progress": {
+        "scanProgress": [
+          "http://127.0.0.1:61504",
+          {
+            "HostProcess": [
+              {
+                "Plugin": [
+                  "SQL Injection",
+                  "40018",
+                  "release",
+                  "Complete",
+                  "147",
+                  "2",
+                  "1"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "TEST-INJ-02": {
+      "status": "COMPLETED",
+      "authenticated": true,
+      "csrf_validated": true,
+      "active_requests": 22,
+      "accepted_requests": 22,
+      "status_counts": {
+        "200": 22
+      },
+      "notes": "CSRF is not applicable to GET XSS forms; POST probes require authenticated, non-denied fixture responses. 500 may be intentional fixture behavior.",
+      "scan_id": "7",
+      "progress": {
+        "scanProgress": [
+          "http://127.0.0.1:61504",
+          {
+            "HostProcess": [
+              {
+                "Plugin": [
+                  "SQL Injection",
+                  "40018",
+                  "release",
+                  "Complete",
+                  "1685",
+                  "22",
+                  "0"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "TEST-INJ-03": {
+      "status": "COMPLETED",
+      "authenticated": true,
+      "csrf_validated": true,
+      "active_requests": 2,
+      "accepted_requests": 2,
+      "status_counts": {
+        "500": 1,
+        "200": 1
+      },
+      "notes": "CSRF is not applicable to GET XSS forms; POST probes require authenticated, non-denied fixture responses. 500 may be intentional fixture behavior.",
+      "scan_id": "8",
+      "progress": {
+        "scanProgress": [
+          "http://127.0.0.1:61504",
+          {
+            "HostProcess": [
+              {
+                "Plugin": [
+                  "SQL Injection",
+                  "40018",
+                  "release",
+                  "Complete",
+                  "138",
+                  "2",
+                  "1"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "TEST-INJ-04": {
+      "status": "COMPLETED",
+      "authenticated": true,
+      "csrf_validated": true,
+      "active_requests": 22,
+      "accepted_requests": 22,
+      "status_counts": {
+        "200": 22
+      },
+      "notes": "CSRF is not applicable to GET XSS forms; POST probes require authenticated, non-denied fixture responses. 500 may be intentional fixture behavior.",
+      "scan_id": "9",
+      "progress": {
+        "scanProgress": [
+          "http://127.0.0.1:61504",
+          {
+            "HostProcess": [
+              {
+                "Plugin": [
+                  "SQL Injection",
+                  "40018",
+                  "release",
+                  "Complete",
+                  "1514",
+                  "22",
+                  "0"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "TEST-INJ-05": {
+      "status": "COMPLETED",
+      "authenticated": true,
+      "csrf_validated": true,
+      "active_requests": 2,
+      "accepted_requests": 2,
+      "status_counts": {
+        "500": 1,
+        "200": 1
+      },
+      "notes": "CSRF is not applicable to GET XSS forms; POST probes require authenticated, non-denied fixture responses. 500 may be intentional fixture behavior.",
+      "scan_id": "10",
+      "progress": {
+        "scanProgress": [
+          "http://127.0.0.1:61504",
+          {
+            "HostProcess": [
+              {
+                "Plugin": [
+                  "SQL Injection",
+                  "40018",
+                  "release",
+                  "Complete",
+                  "157",
+                  "2",
+                  "1"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "TEST-INJ-06": {
+      "status": "COMPLETED",
+      "authenticated": true,
+      "csrf_validated": true,
+      "active_requests": 22,
+      "accepted_requests": 22,
+      "status_counts": {
+        "500": 22
+      },
+      "notes": "CSRF is not applicable to GET XSS forms; POST probes require authenticated, non-denied fixture responses. 500 may be intentional fixture behavior.",
+      "scan_id": "11",
+      "progress": {
+        "scanProgress": [
+          "http://127.0.0.1:61504",
+          {
+            "HostProcess": [
+              {
+                "Plugin": [
+                  "SQL Injection",
+                  "40018",
+                  "release",
+                  "Complete",
+                  "1556",
+                  "22",
+                  "0"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

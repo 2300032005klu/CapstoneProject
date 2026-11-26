@@ -1,0 +1,151 @@
+{
+  "status": "NOT_RUN",
+  "summary": "No local ZAP installation was found; the Docker engine was unavailable. No ZAP findings or detection rates are claimed.",
+  "manifest_sha256": "b4a7e32c74c9d9e7de0d6e3f52bc6ea74e53890274f8538ad6b4e2b51bc2bbc3",
+  "cases": [
+    {
+      "case_id": "TEST-AC-01",
+      "category": "access",
+      "expected_vulnerable": true,
+      "our_scanner": "TP",
+      "zap": "UNSUPPORTED",
+      "observed_detected": null
+    },
+    {
+      "case_id": "TEST-AC-02",
+      "category": "access",
+      "expected_vulnerable": false,
+      "our_scanner": "TN",
+      "zap": "UNSUPPORTED",
+      "observed_detected": null
+    },
+    {
+      "case_id": "TEST-AC-03",
+      "category": "access",
+      "expected_vulnerable": false,
+      "our_scanner": "TN",
+      "zap": "UNSUPPORTED",
+      "observed_detected": null
+    },
+    {
+      "case_id": "TEST-AC-04",
+      "category": "access",
+      "expected_vulnerable": false,
+      "our_scanner": "TN",
+      "zap": "UNSUPPORTED",
+      "observed_detected": null
+    },
+    {
+      "case_id": "TEST-AC-05",
+      "category": "access",
+      "expected_vulnerable": true,
+      "our_scanner": "TP",
+      "zap": "UNSUPPORTED",
+      "observed_detected": null
+    },
+    {
+      "case_id": "TEST-AC-06",
+      "category": "access",
+      "expected_vulnerable": false,
+      "our_scanner": "TN",
+      "zap": "UNSUPPORTED",
+      "observed_detected": null
+    },
+    {
+      "case_id": "TEST-INJ-01",
+      "category": "sqli",
+      "expected_vulnerable": true,
+      "our_scanner": "TP",
+      "zap": "INCOMPLETE",
+      "observed_detected": null
+    },
+    {
+      "case_id": "TEST-INJ-02",
+      "category": "sqli",
+      "expected_vulnerable": false,
+      "our_scanner": "TN",
+      "zap": "INCOMPLETE",
+      "observed_detected": null
+    },
+    {
+      "case_id": "TEST-INJ-03",
+      "category": "sqli",
+      "expected_vulnerable": false,
+      "our_scanner": "TN",
+      "zap": "INCOMPLETE",
+      "observed_detected": null
+    },
+    {
+      "case_id": "TEST-INJ-04",
+      "category": "sqli",
+      "expected_vulnerable": false,
+      "our_scanner": "TN",
+      "zap": "INCOMPLETE",
+      "observed_detected": null
+    },
+    {
+      "case_id": "TEST-INJ-05",
+      "category": "sqli",
+      "expected_vulnerable": true,
+      "our_scanner": "TP",
+      "zap": "INCOMPLETE",
+      "observed_detected": null
+    },
+    {
+      "case_id": "TEST-INJ-06",
+      "category": "sqli",
+      "expected_vulnerable": false,
+      "our_scanner": "TN",
+      "zap": "INCOMPLETE",
+      "observed_detected": null
+    },
+    {
+      "case_id": "TEST-XSS-01",
+      "category": "xss",
+      "expected_vulnerable": true,
+      "our_scanner": "TP",
+      "zap": "INCOMPLETE",
+      "observed_detected": null
+    },
+    {
+      "case_id": "TEST-XSS-02",
+      "category": "xss",
+      "expected_vulnerable": false,
+      "our_scanner": "TN",
+      "zap": "INCOMPLETE",
+      "observed_detected": null
+    },
+    {
+      "case_id": "TEST-XSS-03",
+      "category": "xss",
+      "expected_vulnerable": false,
+      "our_scanner": "TN",
+      "zap": "INCOMPLETE",
+      "observed_detected": null
+    },
+    {
+      "case_id": "TEST-XSS-04",
+      "category": "xss",
+      "expected_vulnerable": false,
+      "our_scanner": "TN",
+      "zap": "INCOMPLETE",
+      "observed_detected": null
+    },
+    {
+      "case_id": "TEST-XSS-05",
+      "category": "xss",
+      "expected_vulnerable": false,
+      "our_scanner": "TN",
+      "zap": "INCOMPLETE",
+      "observed_detected": null
+    },
+    {
+      "case_id": "TEST-XSS-06",
+      "category": "xss",
+      "expected_vulnerable": true,
+      "our_scanner": "TP",
+      "zap": "INCOMPLETE",
+      "observed_detected": null
+    }
+  ]
+}

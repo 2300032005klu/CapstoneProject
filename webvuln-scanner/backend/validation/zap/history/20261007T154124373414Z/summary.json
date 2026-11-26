@@ -1,0 +1,10 @@
+{
+  "status": "FAILED",
+  "summary": "This benchmark attempt failed. No cases are scored as safe; see run-metadata.json.",
+  "checked_at": "2026-10-07T15:40:35.274510+00:00",
+  "manifest_sha256": "b4a7e32c74c9d9e7de0d6e3f52bc6ea74e53890274f8538ad6b4e2b51bc2bbc3",
+  "counts": {
+    "UNSUPPORTED": 6,
+    "INCOMPLETE": 12
+  }
+}

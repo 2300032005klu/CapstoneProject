@@ -1,0 +1,64 @@
+{
+  "cases": [
+    {
+      "case_id": "TEST-XSS-01",
+      "expected_vulnerable": true,
+      "observed_detected": true,
+      "classification": "TP"
+    },
+    {
+      "case_id": "TEST-XSS-02",
+      "expected_vulnerable": false,
+      "observed_detected": false,
+      "classification": "TN"
+    },
+    {
+      "case_id": "TEST-INJ-01",
+      "expected_vulnerable": true,
+      "observed_detected": true,
+      "classification": "TP"
+    },
+    {
+      "case_id": "TEST-INJ-02",
+      "expected_vulnerable": false,
+      "observed_detected": false,
+      "classification": "TN"
+    },
+    {
+      "case_id": "TEST-AC-01",
+      "expected_vulnerable": true,
+      "observed_detected": true,
+      "classification": "TP"
+    },
+    {
+      "case_id": "TEST-AC-02",
+      "expected_vulnerable": false,
+      "observed_detected": false,
+      "classification": "TN"
+    }
+  ],
+  "counts": {
+    "TP": 3,
+    "FP": 0,
+    "TN": 3,
+    "FN": 0,
+    "INCOMPLETE": 0
+  },
+  "known_vulnerable_cases": 3,
+  "known_safe_cases": 3,
+  "detection_coverage": 1.0,
+  "false_positive_rate": 0.0,
+  "scope": "Only these versioned local fixtures; not a general accuracy or acceptance claim.",
+  "checked_at": "2026-09-21T12:52:59.210177+00:00",
+  "transport": "HTTPS",
+  "scan_status": "COMPLETED",
+  "scan_error": null,
+  "pages": 5,
+  "forms": 4,
+  "requests": 75,
+  "finding_count": 3,
+  "external_target_rejected": true,
+  "html_pdf_verified": true,
+  "database_verified": true,
+  "untrusted_ca_rejected_by_default": true
+}

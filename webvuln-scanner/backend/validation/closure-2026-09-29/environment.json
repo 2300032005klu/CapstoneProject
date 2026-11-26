@@ -1,0 +1,54 @@
+{
+  "recorded_at": "2026-09-29T03:44:54.608075+00:00",
+  "status": "PARTIAL",
+  "os": "Windows-11-10.0.26200-SP0",
+  "processor": "AMD64 Family 25 Model 80 Stepping 0, AuthenticAMD",
+  "logical_cpus": 12,
+  "python": "3.12.14",
+  "sqlite": "3.53.1",
+  "node": "v22.15.0",
+  "npm": "10.9.2",
+  "packages": {
+    "fastapi": "0.115.0",
+    "sqlalchemy": "2.0.35",
+    "httpx": "0.27.2",
+    "Flask": "3.0.3",
+    "pytest": "8.3.3",
+    "reportlab": "4.2.5",
+    "uvicorn": "0.30.6"
+  },
+  "hashes": {
+    "lab/frozen-v2.json": "b4a7e32c74c9d9e7de0d6e3f52bc6ea74e53890274f8538ad6b4e2b51bc2bbc3",
+    "requirements.txt": "e9038485817fefc0e8ba9d91f90aaeeb1eb8690e93705280c4c7af355b9c73a5",
+    "requirements-dev.txt": "d718b46419083ae3ee61138c0efb03e115e6133844bf8adb53c8793c9c4f0cb7",
+    "../frontend/package-lock.json": "aeb0731dd714b0ad2d7a9f1b31e5064522dcc81f42ecb73401b34110bb29539f"
+  },
+  "frozen_hash_checks": {
+    "lab/fixtures.py": true,
+    "lab/oracle-v2.json": true,
+    "lab/target_profiles.example.json": true,
+    "app/scanners/xss.py": true,
+    "app/scanners/sql_injection.py": true,
+    "app/scanners/access_control.py": true,
+    "app/services/evaluation.py": true,
+    "app/services/severity.py": true,
+    "app/services/remediation.py": true
+  },
+  "workload": {
+    "modules": [
+      "xss",
+      "sqli",
+      "access"
+    ],
+    "cases": 18,
+    "max_depth": 1,
+    "max_pages": 50,
+    "request_timeout_seconds": 8,
+    "observed_pages": 13,
+    "observed_forms": 12,
+    "observed_requests": 193
+  },
+  "resource_equivalence": "PENDING: no signed historical reference hardware/facility/load/runtime envelope; current observations do not establish equivalence.",
+  "limits_source": "app/config.py; fixture validation and demo use inherited operator settings, not a historical resource approval",
+  "services": "Single backend process, isolated SQLite, loopback Flask fixture, frontend Vite for browser check"
+}

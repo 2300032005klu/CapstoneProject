@@ -1,0 +1,116 @@
+{
+  "origin": "http://127.0.0.1:REPLACE_WITH_LAB_PORT",
+  "manifest_sha256": "b4a7e32c74c9d9e7de0d6e3f52bc6ea74e53890274f8538ad6b4e2b51bc2bbc3",
+  "zap_version": "",
+  "reviewer": "",
+  "cases": {
+    "TEST-AC-01": {
+      "status": "NOT_RUN",
+      "authenticated": false,
+      "csrf_validated": false,
+      "notes": ""
+    },
+    "TEST-AC-02": {
+      "status": "NOT_RUN",
+      "authenticated": false,
+      "csrf_validated": false,
+      "notes": ""
+    },
+    "TEST-AC-03": {
+      "status": "NOT_RUN",
+      "authenticated": false,
+      "csrf_validated": false,
+      "notes": ""
+    },
+    "TEST-AC-04": {
+      "status": "NOT_RUN",
+      "authenticated": false,
+      "csrf_validated": false,
+      "notes": ""
+    },
+    "TEST-AC-05": {
+      "status": "NOT_RUN",
+      "authenticated": false,
+      "csrf_validated": false,
+      "notes": ""
+    },
+    "TEST-AC-06": {
+      "status": "NOT_RUN",
+      "authenticated": false,
+      "csrf_validated": false,
+      "notes": ""
+    },
+    "TEST-INJ-01": {
+      "status": "NOT_RUN",
+      "authenticated": false,
+      "csrf_validated": false,
+      "notes": ""
+    },
+    "TEST-INJ-02": {
+      "status": "NOT_RUN",
+      "authenticated": false,
+      "csrf_validated": false,
+      "notes": ""
+    },
+    "TEST-INJ-03": {
+      "status": "NOT_RUN",
+      "authenticated": false,
+      "csrf_validated": false,
+      "notes": ""
+    },
+    "TEST-INJ-04": {
+      "status": "NOT_RUN",
+      "authenticated": false,
+      "csrf_validated": false,
+      "notes": ""
+    },
+    "TEST-INJ-05": {
+      "status": "NOT_RUN",
+      "authenticated": false,
+      "csrf_validated": false,
+      "notes": ""
+    },
+    "TEST-INJ-06": {
+      "status": "NOT_RUN",
+      "authenticated": false,
+      "csrf_validated": false,
+      "notes": ""
+    },
+    "TEST-XSS-01": {
+      "status": "NOT_RUN",
+      "authenticated": false,
+      "csrf_validated": false,
+      "notes": ""
+    },
+    "TEST-XSS-02": {
+      "status": "NOT_RUN",
+      "authenticated": false,
+      "csrf_validated": false,
+      "notes": ""
+    },
+    "TEST-XSS-03": {
+      "status": "NOT_RUN",
+      "authenticated": false,
+      "csrf_validated": false,
+      "notes": ""
+    },
+    "TEST-XSS-04": {
+      "status": "NOT_RUN",
+      "authenticated": false,
+      "csrf_validated": false,
+      "notes": ""
+    },
+    "TEST-XSS-05": {
+      "status": "NOT_RUN",
+      "authenticated": false,
+      "csrf_validated": false,
+      "notes": ""
+    },
+    "TEST-XSS-06": {
+      "status": "NOT_RUN",
+      "authenticated": false,
+      "csrf_validated": false,
+      "notes": ""
+    }
+  }
+}

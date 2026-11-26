@@ -1,0 +1,31 @@
+{
+  "checked_at": "2026-10-07T15:46:51.235852+00:00",
+  "safe_scan": {
+    "id": 2,
+    "name": "Safe escaped XSS example",
+    "target_url": "http://127.0.0.1:62215/xss/safe",
+    "target_profile": "capstone",
+    "max_depth": 0,
+    "request_timeout": 8.0,
+    "max_pages": 50,
+    "modules": "xss",
+    "status": "COMPLETED",
+    "phase": "Done",
+    "progress_percent": 100,
+    "pages_discovered": 1,
+    "forms_discovered": 1,
+    "requests_sent": 7,
+    "findings_count": 0,
+    "high_critical_count": 0,
+    "error_message": null,
+    "started_at": "2026-10-07T15:46:49.948895",
+    "finished_at": "2026-10-07T15:46:51.166249",
+    "created_at": "2026-10-07T15:46:49.930302"
+  },
+  "findings": [],
+  "unauthorised_target_status": 400,
+  "unauthorised_target_error": {
+    "detail": "Target URL is not authorized for scanning: Host is outside the explicitly approved AUTHORIZED_TARGETS lab allowlist. Only scan applications that you own or have explicit permission to test."
+  },
+  "boundary": "Only the escaped XSS route with XSS enabled, depth 0; not a website security guarantee."
+}

@@ -1,0 +1,130 @@
+{
+  "checked_at": "2026-10-07T15:47:29.968642+00:00",
+  "source": "D:\\project\\webvuln-scanner\\webvuln-scanner\\backend\\validation\\pytest-results.xml",
+  "source_sha256": "55b2f975021ba4cfb43613962aff77750eed8022bb163f3568fb43fccb08ed7e",
+  "conditions": [
+    {
+      "condition": "unauthorised_target",
+      "status": "PASS",
+      "missing": [],
+      "tests": [
+        {
+          "name": "test_auth_scope_validation_and_limits",
+          "outcome": "PASS"
+        }
+      ]
+    },
+    {
+      "condition": "safe_false_positive_controls",
+      "status": "PASS",
+      "missing": [],
+      "tests": [
+        {
+          "name": "test_xss_inert_or_escaped_contexts_are_not_findings[<!-- {probe} -->]",
+          "outcome": "PASS"
+        },
+        {
+          "name": "test_xss_inert_or_escaped_contexts_are_not_findings[<textarea>{probe}</textarea>]",
+          "outcome": "PASS"
+        },
+        {
+          "name": "test_xss_inert_or_escaped_contexts_are_not_findings[<title>{probe}</title>]",
+          "outcome": "PASS"
+        },
+        {
+          "name": "test_xss_inert_or_escaped_contexts_are_not_findings[<script>var text = \"{probe}\";</script>]",
+          "outcome": "PASS"
+        },
+        {
+          "name": "test_xss_inert_or_escaped_contexts_are_not_findings[<style>{probe}</style>]",
+          "outcome": "PASS"
+        },
+        {
+          "name": "test_xss_inert_or_escaped_contexts_are_not_findings[<template>{probe}</template>]",
+          "outcome": "PASS"
+        },
+        {
+          "name": "test_xss_inert_or_escaped_contexts_are_not_findings[<noscript>{probe}</noscript>]",
+          "outcome": "PASS"
+        },
+        {
+          "name": "test_xss_inert_or_escaped_contexts_are_not_findings[<div data-text=\"{tag}\"></div>]",
+          "outcome": "PASS"
+        },
+        {
+          "name": "test_xss_inert_or_escaped_contexts_are_not_findings[<p>&lt;XSS_TEST_FIXED&gt;</p>]",
+          "outcome": "PASS"
+        },
+        {
+          "name": "test_injection_negative_evidence[changed_only]",
+          "outcome": "PASS"
+        },
+        {
+          "name": "test_injection_negative_evidence[generic_error]",
+          "outcome": "PASS"
+        },
+        {
+          "name": "test_injection_negative_evidence[baseline_error]",
+          "outcome": "PASS"
+        },
+        {
+          "name": "test_injection_negative_evidence[transient_error]",
+          "outcome": "PASS"
+        },
+        {
+          "name": "test_injection_negative_evidence[control_error]",
+          "outcome": "PASS"
+        }
+      ]
+    },
+    {
+      "condition": "incomplete_coverage",
+      "status": "PASS",
+      "missing": [],
+      "tests": [
+        {
+          "name": "test_access_control_bad_owner_baseline_is_incomplete",
+          "outcome": "PASS"
+        },
+        {
+          "name": "test_denied_csrf_replay_is_incomplete",
+          "outcome": "PASS"
+        },
+        {
+          "name": "test_evaluation_detects_false_results_and_incomplete_work",
+          "outcome": "PASS"
+        }
+      ]
+    },
+    {
+      "condition": "authentication_boundary",
+      "status": "PASS",
+      "missing": [],
+      "tests": [
+        {
+          "name": "test_missing_credentials_fails_without_password_in_error",
+          "outcome": "PASS"
+        },
+        {
+          "name": "test_auth_headers_never_follow_external_redirect",
+          "outcome": "PASS"
+        },
+        {
+          "name": "test_history_summary_and_owned_reports",
+          "outcome": "PASS"
+        }
+      ]
+    },
+    {
+      "condition": "restart_recovery",
+      "status": "PASS",
+      "missing": [],
+      "tests": [
+        {
+          "name": "test_restart_recovers_running_scan_and_keeps_findings",
+          "outcome": "PASS"
+        }
+      ]
+    }
+  ]
+}

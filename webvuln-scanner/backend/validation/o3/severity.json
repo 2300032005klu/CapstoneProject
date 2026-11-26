@@ -1,0 +1,50 @@
+{
+  "dataset_version": "CYBER19-local-v2",
+  "checks": [
+    {
+      "case_id": "TEST-AC-01",
+      "expected": "High",
+      "observed": [
+        "High"
+      ]
+    },
+    {
+      "case_id": "TEST-AC-05",
+      "expected": "High",
+      "observed": [
+        "High"
+      ]
+    },
+    {
+      "case_id": "TEST-INJ-01",
+      "expected": "High",
+      "observed": [
+        "High"
+      ]
+    },
+    {
+      "case_id": "TEST-INJ-05",
+      "expected": "High",
+      "observed": [
+        "High"
+      ]
+    },
+    {
+      "case_id": "TEST-XSS-01",
+      "expected": "High",
+      "observed": [
+        "High"
+      ]
+    },
+    {
+      "case_id": "TEST-XSS-06",
+      "expected": "High",
+      "observed": [
+        "High"
+      ]
+    }
+  ],
+  "matching": 6,
+  "total": 6,
+  "scope": "Rule-based project severity expectations, not an objective universal rating."
+}

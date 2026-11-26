@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+
+# Backend runtime data
+backend/*.db
+backend/generated_reports/
+backend/.env
+backend/target_profiles.local.json
+*-key.pem
+
+# Node
+node_modules/
+dist/
+frontend/.env
+
+# Test app
+test-vulnerable-app/__pycache__/
+
+# Misc
+.DS_Store
+*.log
+.env
+.tools/

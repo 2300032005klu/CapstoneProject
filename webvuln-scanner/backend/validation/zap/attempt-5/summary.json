@@ -1,0 +1,13 @@
+{
+  "status": "COMPLETED",
+  "summary": "Imported ZAP evidence. Incomplete and unsupported cases are not scored as negatives.",
+  "checked_at": "2026-10-07T15:37:16.953406+00:00",
+  "manifest_sha256": "b4a7e32c74c9d9e7de0d6e3f52bc6ea74e53890274f8538ad6b4e2b51bc2bbc3",
+  "counts": {
+    "UNSUPPORTED": 6,
+    "TP": 4,
+    "TN": 7,
+    "FP": 1
+  },
+  "source_report_sha256": "038e0fa356666c46c510c0af625bb1c131b799e1245fbc62526b58027762af58"
+}

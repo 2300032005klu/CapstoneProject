@@ -1,0 +1,8 @@
+[
+  {"case_id":"TEST-XSS-01","module":"xss","path":"/xss/vulnerable","finding_type":"Reflected XSS","expected_vulnerable":true,"reason":"User input is interpolated into an HTML element without escaping."},
+  {"case_id":"TEST-XSS-02","module":"xss","path":"/xss/safe","finding_type":"Reflected XSS","expected_vulnerable":false,"reason":"HTML escaping is applied to every reflected input value."},
+  {"case_id":"TEST-INJ-01","module":"sqli","path":"/inj/vulnerable","finding_type":"SQL Injection","expected_vulnerable":true,"reason":"The POST parameter is concatenated into a real SQLite statement."},
+  {"case_id":"TEST-INJ-02","module":"sqli","path":"/inj/safe","finding_type":"SQL Injection","expected_vulnerable":false,"reason":"The same POST parameter uses SQLite parameter binding."},
+  {"case_id":"TEST-AC-01","module":"access","path":"/ac/vulnerable/2","finding_type":"Broken Object-Level Authorization","expected_vulnerable":true,"reason":"Authenticated user 1 can read user 2's fixed private resource without an ownership check."},
+  {"case_id":"TEST-AC-02","module":"access","path":"/ac/safe/2","finding_type":"Broken Object-Level Authorization","expected_vulnerable":false,"reason":"The server checks resource ownership and returns 403 to user 1 for resource 2."}
+]

@@ -1,0 +1,712 @@
+{
+  "requests": [
+    {
+      "path": "/xss/vulnerable",
+      "method": "GET",
+      "status": 200,
+      "rule": "40012",
+      "authenticated": true
+    },
+    {
+      "path": "/xss/vulnerable",
+      "method": "GET",
+      "status": 200,
+      "rule": "40012",
+      "authenticated": true
+    },
+    {
+      "path": "/xss/safe",
+      "method": "GET",
+      "status": 200,
+      "rule": "40012",
+      "authenticated": true
+    },
+    {
+      "path": "/xss/safe",
+      "method": "GET",
+      "status": 200,
+      "rule": "40012",
+      "authenticated": true
+    },
+    {
+      "path": "/xss/safe",
+      "method": "GET",
+      "status": 200,
+      "rule": "40012",
+      "authenticated": true
+    },
+    {
+      "path": "/xss/safe",
+      "method": "GET",
+      "status": 200,
+      "rule": "40012",
+      "authenticated": true
+    },
+    {
+      "path": "/xss/safe",
+      "method": "GET",
+      "status": 200,
+      "rule": "40012",
+      "authenticated": true
+    },
+    {
+      "path": "/xss/safe",
+      "method": "GET",
+      "status": 200,
+      "rule": "40012",
+      "authenticated": true
+    },
+    {
+      "path": "/xss/inert",
+      "method": "GET",
+      "status": 200,
+      "rule": "40012",
+      "authenticated": true
+    },
+    {
+      "path": "/xss/inert",
+      "method": "GET",
+      "status": 200,
+      "rule": "40012",
+      "authenticated": true
+    },
+    {
+      "path": "/xss/inert",
+      "method": "GET",
+      "status": 200,
+      "rule": "40012",
+      "authenticated": true
+    },
+    {
+      "path": "/xss/inert",
+      "method": "GET",
+      "status": 200,
+      "rule": "40012",
+      "authenticated": true
+    },
+    {
+      "path": "/xss/inert",
+      "method": "GET",
+      "status": 200,
+      "rule": "40012",
+      "authenticated": true
+    },
+    {
+      "path": "/xss/attribute",
+      "method": "GET",
+      "status": 200,
+      "rule": "40012",
+      "authenticated": true
+    },
+    {
+      "path": "/xss/attribute",
+      "method": "GET",
+      "status": 200,
+      "rule": "40012",
+      "authenticated": true
+    },
+    {
+      "path": "/xss/attribute",
+      "method": "GET",
+      "status": 200,
+      "rule": "40012",
+      "authenticated": true
+    },
+    {
+      "path": "/xss/attribute",
+      "method": "GET",
+      "status": 200,
+      "rule": "40012",
+      "authenticated": true
+    },
+    {
+      "path": "/xss/attribute",
+      "method": "GET",
+      "status": 200,
+      "rule": "40012",
+      "authenticated": true
+    },
+    {
+      "path": "/xss/plain",
+      "method": "GET",
+      "status": 200,
+      "rule": "40012",
+      "authenticated": true
+    },
+    {
+      "path": "/xss/plain",
+      "method": "GET",
+      "status": 200,
+      "rule": "40012",
+      "authenticated": true
+    },
+    {
+      "path": "/xss/plain",
+      "method": "GET",
+      "status": 200,
+      "rule": "40012",
+      "authenticated": true
+    },
+    {
+      "path": "/xss/plain",
+      "method": "GET",
+      "status": 200,
+      "rule": "40012",
+      "authenticated": true
+    },
+    {
+      "path": "/xss/plain",
+      "method": "GET",
+      "status": 200,
+      "rule": "40012",
+      "authenticated": true
+    },
+    {
+      "path": "/xss/plain",
+      "method": "GET",
+      "status": 200,
+      "rule": "40012",
+      "authenticated": true
+    },
+    {
+      "path": "/xss/plain",
+      "method": "GET",
+      "status": 200,
+      "rule": "40012",
+      "authenticated": true
+    },
+    {
+      "path": "/xss/plain",
+      "method": "GET",
+      "status": 200,
+      "rule": "40012",
+      "authenticated": true
+    },
+    {
+      "path": "/xss/plain",
+      "method": "GET",
+      "status": 200,
+      "rule": "40012",
+      "authenticated": true
+    },
+    {
+      "path": "/xss/nested",
+      "method": "GET",
+      "status": 200,
+      "rule": "40012",
+      "authenticated": true
+    },
+    {
+      "path": "/xss/nested",
+      "method": "GET",
+      "status": 200,
+      "rule": "40012",
+      "authenticated": true
+    },
+    {
+      "path": "/inj/vulnerable",
+      "method": "POST",
+      "status": 500,
+      "rule": "40018",
+      "authenticated": true
+    },
+    {
+      "path": "/inj/vulnerable",
+      "method": "POST",
+      "status": 200,
+      "rule": "40018",
+      "authenticated": true
+    },
+    {
+      "path": "/inj/safe",
+      "method": "POST",
+      "status": 200,
+      "rule": "40018",
+      "authenticated": true
+    },
+    {
+      "path": "/inj/safe",
+      "method": "POST",
+      "status": 200,
+      "rule": "40018",
+      "authenticated": true
+    },
+    {
+      "path": "/inj/safe",
+      "method": "POST",
+      "status": 200,
+      "rule": "40018",
+      "authenticated": true
+    },
+    {
+      "path": "/inj/safe",
+      "method": "POST",
+      "status": 200,
+      "rule": "40018",
+      "authenticated": true
+    },
+    {
+      "path": "/inj/safe",
+      "method": "POST",
+      "status": 200,
+      "rule": "40018",
+      "authenticated": true
+    },
+    {
+      "path": "/inj/safe",
+      "method": "POST",
+      "status": 200,
+      "rule": "40018",
+      "authenticated": true
+    },
+    {
+      "path": "/inj/safe",
+      "method": "POST",
+      "status": 200,
+      "rule": "40018",
+      "authenticated": true
+    },
+    {
+      "path": "/inj/safe",
+      "method": "POST",
+      "status": 200,
+      "rule": "40018",
+      "authenticated": true
+    },
+    {
+      "path": "/inj/safe",
+      "method": "POST",
+      "status": 200,
+      "rule": "40018",
+      "authenticated": true
+    },
+    {
+      "path": "/inj/safe",
+      "method": "POST",
+      "status": 200,
+      "rule": "40018",
+      "authenticated": true
+    },
+    {
+      "path": "/inj/safe",
+      "method": "POST",
+      "status": 200,
+      "rule": "40018",
+      "authenticated": true
+    },
+    {
+      "path": "/inj/safe",
+      "method": "POST",
+      "status": 200,
+      "rule": "40018",
+      "authenticated": true
+    },
+    {
+      "path": "/inj/safe",
+      "method": "POST",
+      "status": 200,
+      "rule": "40018",
+      "authenticated": true
+    },
+    {
+      "path": "/inj/safe",
+      "method": "POST",
+      "status": 200,
+      "rule": "40018",
+      "authenticated": true
+    },
+    {
+      "path": "/inj/safe",
+      "method": "POST",
+      "status": 200,
+      "rule": "40018",
+      "authenticated": true
+    },
+    {
+      "path": "/inj/safe",
+      "method": "POST",
+      "status": 200,
+      "rule": "40018",
+      "authenticated": true
+    },
+    {
+      "path": "/inj/safe",
+      "method": "POST",
+      "status": 200,
+      "rule": "40018",
+      "authenticated": true
+    },
+    {
+      "path": "/inj/safe",
+      "method": "POST",
+      "status": 200,
+      "rule": "40018",
+      "authenticated": true
+    },
+    {
+      "path": "/inj/safe",
+      "method": "POST",
+      "status": 200,
+      "rule": "40018",
+      "authenticated": true
+    },
+    {
+      "path": "/inj/safe",
+      "method": "POST",
+      "status": 200,
+      "rule": "40018",
+      "authenticated": true
+    },
+    {
+      "path": "/inj/safe",
+      "method": "POST",
+      "status": 200,
+      "rule": "40018",
+      "authenticated": true
+    },
+    {
+      "path": "/inj/safe",
+      "method": "POST",
+      "status": 200,
+      "rule": "40018",
+      "authenticated": true
+    },
+    {
+      "path": "/inj/generic",
+      "method": "POST",
+      "status": 500,
+      "rule": "40018",
+      "authenticated": true
+    },
+    {
+      "path": "/inj/generic",
+      "method": "POST",
+      "status": 200,
+      "rule": "40018",
+      "authenticated": true
+    },
+    {
+      "path": "/inj/response",
+      "method": "POST",
+      "status": 200,
+      "rule": "40018",
+      "authenticated": true
+    },
+    {
+      "path": "/inj/response",
+      "method": "POST",
+      "status": 200,
+      "rule": "40018",
+      "authenticated": true
+    },
+    {
+      "path": "/inj/response",
+      "method": "POST",
+      "status": 200,
+      "rule": "40018",
+      "authenticated": true
+    },
+    {
+      "path": "/inj/response",
+      "method": "POST",
+      "status": 200,
+      "rule": "40018",
+      "authenticated": true
+    },
+    {
+      "path": "/inj/response",
+      "method": "POST",
+      "status": 200,
+      "rule": "40018",
+      "authenticated": true
+    },
+    {
+      "path": "/inj/response",
+      "method": "POST",
+      "status": 200,
+      "rule": "40018",
+      "authenticated": true
+    },
+    {
+      "path": "/inj/response",
+      "method": "POST",
+      "status": 200,
+      "rule": "40018",
+      "authenticated": true
+    },
+    {
+      "path": "/inj/response",
+      "method": "POST",
+      "status": 200,
+      "rule": "40018",
+      "authenticated": true
+    },
+    {
+      "path": "/inj/response",
+      "method": "POST",
+      "status": 200,
+      "rule": "40018",
+      "authenticated": true
+    },
+    {
+      "path": "/inj/response",
+      "method": "POST",
+      "status": 200,
+      "rule": "40018",
+      "authenticated": true
+    },
+    {
+      "path": "/inj/response",
+      "method": "POST",
+      "status": 200,
+      "rule": "40018",
+      "authenticated": true
+    },
+    {
+      "path": "/inj/response",
+      "method": "POST",
+      "status": 200,
+      "rule": "40018",
+      "authenticated": true
+    },
+    {
+      "path": "/inj/response",
+      "method": "POST",
+      "status": 200,
+      "rule": "40018",
+      "authenticated": true
+    },
+    {
+      "path": "/inj/response",
+      "method": "POST",
+      "status": 200,
+      "rule": "40018",
+      "authenticated": true
+    },
+    {
+      "path": "/inj/response",
+      "method": "POST",
+      "status": 200,
+      "rule": "40018",
+      "authenticated": true
+    },
+    {
+      "path": "/inj/response",
+      "method": "POST",
+      "status": 200,
+      "rule": "40018",
+      "authenticated": true
+    },
+    {
+      "path": "/inj/response",
+      "method": "POST",
+      "status": 200,
+      "rule": "40018",
+      "authenticated": true
+    },
+    {
+      "path": "/inj/response",
+      "method": "POST",
+      "status": 200,
+      "rule": "40018",
+      "authenticated": true
+    },
+    {
+      "path": "/inj/response",
+      "method": "POST",
+      "status": 200,
+      "rule": "40018",
+      "authenticated": true
+    },
+    {
+      "path": "/inj/response",
+      "method": "POST",
+      "status": 200,
+      "rule": "40018",
+      "authenticated": true
+    },
+    {
+      "path": "/inj/response",
+      "method": "POST",
+      "status": 200,
+      "rule": "40018",
+      "authenticated": true
+    },
+    {
+      "path": "/inj/response",
+      "method": "POST",
+      "status": 200,
+      "rule": "40018",
+      "authenticated": true
+    },
+    {
+      "path": "/inj/like",
+      "method": "POST",
+      "status": 500,
+      "rule": "40018",
+      "authenticated": true
+    },
+    {
+      "path": "/inj/like",
+      "method": "POST",
+      "status": 200,
+      "rule": "40018",
+      "authenticated": true
+    },
+    {
+      "path": "/inj/baseline",
+      "method": "POST",
+      "status": 500,
+      "rule": "40018",
+      "authenticated": true
+    },
+    {
+      "path": "/inj/baseline",
+      "method": "POST",
+      "status": 500,
+      "rule": "40018",
+      "authenticated": true
+    },
+    {
+      "path": "/inj/baseline",
+      "method": "POST",
+      "status": 500,
+      "rule": "40018",
+      "authenticated": true
+    },
+    {
+      "path": "/inj/baseline",
+      "method": "POST",
+      "status": 500,
+      "rule": "40018",
+      "authenticated": true
+    },
+    {
+      "path": "/inj/baseline",
+      "method": "POST",
+      "status": 500,
+      "rule": "40018",
+      "authenticated": true
+    },
+    {
+      "path": "/inj/baseline",
+      "method": "POST",
+      "status": 500,
+      "rule": "40018",
+      "authenticated": true
+    },
+    {
+      "path": "/inj/baseline",
+      "method": "POST",
+      "status": 500,
+      "rule": "40018",
+      "authenticated": true
+    },
+    {
+      "path": "/inj/baseline",
+      "method": "POST",
+      "status": 500,
+      "rule": "40018",
+      "authenticated": true
+    },
+    {
+      "path": "/inj/baseline",
+      "method": "POST",
+      "status": 500,
+      "rule": "40018",
+      "authenticated": true
+    },
+    {
+      "path": "/inj/baseline",
+      "method": "POST",
+      "status": 500,
+      "rule": "40018",
+      "authenticated": true
+    },
+    {
+      "path": "/inj/baseline",
+      "method": "POST",
+      "status": 500,
+      "rule": "40018",
+      "authenticated": true
+    },
+    {
+      "path": "/inj/baseline",
+      "method": "POST",
+      "status": 500,
+      "rule": "40018",
+      "authenticated": true
+    },
+    {
+      "path": "/inj/baseline",
+      "method": "POST",
+      "status": 500,
+      "rule": "40018",
+      "authenticated": true
+    },
+    {
+      "path": "/inj/baseline",
+      "method": "POST",
+      "status": 500,
+      "rule": "40018",
+      "authenticated": true
+    },
+    {
+      "path": "/inj/baseline",
+      "method": "POST",
+      "status": 500,
+      "rule": "40018",
+      "authenticated": true
+    },
+    {
+      "path": "/inj/baseline",
+      "method": "POST",
+      "status": 500,
+      "rule": "40018",
+      "authenticated": true
+    },
+    {
+      "path": "/inj/baseline",
+      "method": "POST",
+      "status": 500,
+      "rule": "40018",
+      "authenticated": true
+    },
+    {
+      "path": "/inj/baseline",
+      "method": "POST",
+      "status": 500,
+      "rule": "40018",
+      "authenticated": true
+    },
+    {
+      "path": "/inj/baseline",
+      "method": "POST",
+      "status": 500,
+      "rule": "40018",
+      "authenticated": true
+    },
+    {
+      "path": "/inj/baseline",
+      "method": "POST",
+      "status": 500,
+      "rule": "40018",
+      "authenticated": true
+    },
+    {
+      "path": "/inj/baseline",
+      "method": "POST",
+      "status": 500,
+      "rule": "40018",
+      "authenticated": true
+    },
+    {
+      "path": "/inj/baseline",
+      "method": "POST",
+      "status": 500,
+      "rule": "40018",
+      "authenticated": true
+    }
+  ],
+  "note": "Only method/path/status/rule/authenticated retained. Cookies, credentials, bodies and tokens omitted."
+}

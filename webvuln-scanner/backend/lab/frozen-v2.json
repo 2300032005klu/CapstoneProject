@@ -1,0 +1,25 @@
+{
+  "dataset_version": "CYBER19-local-v2",
+  "frozen_at": "2026-09-21T13:23:04.532553+00:00",
+  "application": "Independent Flask/SQLite fixture app v2",
+  "sha256": {
+    "lab/fixtures.py": "b713b272dcf490b7e87e77e15b73c7773217b4ae37b3f44f9ca2b5b7200226a2",
+    "lab/oracle-v2.json": "2c68b95f0069fdc6c78df15d75341f06695dde15bd7070786799fb0e52018cc0",
+    "lab/target_profiles.example.json": "27116d383373e22c3f00982cc6b642c2a89e1dbbb8b1072a347afc9d19cc8914",
+    "app/scanners/xss.py": "2a766c3e3d0ca8b9fc133c1d54b258f48f002ff180a8742ced2d243680bb386a",
+    "app/scanners/sql_injection.py": "dfb0480934e71b8eb1afdb6f16f877aed2330f7e7ada8e1cea96c0fa8e75c261",
+    "app/scanners/access_control.py": "a901bc9ee2b740cda19ed093379fe83ee0034520430c2e2ac9841b69c54b4e90",
+    "app/services/evaluation.py": "057850b2f63b1ba7fc31619c097a59a75a157e2457a4c0b862e1e838d18c56df",
+    "app/services/severity.py": "6c103c7791f3e81165f0f08c9962a94694e3781a4c07887af06ba74309444aba",
+    "app/services/remediation.py": "782dfbb1dbdf2aefcaecd1fcb845afbfa74713a5f925267a9fe5a4cf630009f5"
+  },
+  "cases": 18,
+  "modules": [
+    "xss",
+    "sqli",
+    "access"
+  ],
+  "max_depth": 1,
+  "max_pages": 50,
+  "scope": "Regression evaluation set: six existing development cases and twelve additional cases; not an independently held-out acceptance corpus. No detector tuning after freeze."
+}

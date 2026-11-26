@@ -1,0 +1,33 @@
+{
+  "checked_at": "2026-09-22T03:58:33.382621+00:00",
+  "method": "Observed browser interaction against real temporary FastAPI/Vite/Flask services. No mocked UI counts.",
+  "scan": {
+    "status": "COMPLETED",
+    "pages": 13,
+    "forms": 12,
+    "requests": 193,
+    "findings": 6
+  },
+  "checks": {
+    "existing_react_stack_preserved": "PASS",
+    "invalid_login_message": "PASS (2026-09-21 browser session)",
+    "login_dashboard": "PASS",
+    "authorised_scan_form_profile_and_modules": "PASS (2026-09-21 browser session)",
+    "external_target_error_visible": "PASS (2026-09-21 browser session; example.com blocked before target traffic)",
+    "live_phase_and_actual_counts": "PASS",
+    "history_and_owned_findings": "PASS",
+    "vulnerability_type_filter": "PASS (2026-09-21 browser session)",
+    "finding_dialog_evidence_and_remediation": "PASS after StrictMode close fix",
+    "dialog_escape_and_focus_return": "PASS",
+    "authenticated_html_report": "PASS after switching sandboxed preview to srcDoc",
+    "authenticated_pdf_data": "PASS: frontend produced application/pdf data with PDF header; backend verifies PDF bytes",
+    "pdf_saved_download": "UNVERIFIED: in-app browser did not report a download event for blob or data URL links; explicit Save PDF link is present",
+    "mobile_390x844_layout_and_navigation": "PASS",
+    "evaluation_from_saved_evidence": "PASS",
+    "logout_and_protected_dashboard_redirect": "PASS"
+  },
+  "limitations": [
+    "Desktop/mobile visual checks are manual, not a persistent browser regression suite.",
+    "Disk save of PDF requires verification in the demo browser."
+  ]
+}

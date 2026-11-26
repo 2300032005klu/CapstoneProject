@@ -1,0 +1,23 @@
+{
+  "checked_at": "2026-09-29T03:44:55.972807+00:00",
+  "status": "PENDING",
+  "live_comparison": "NOT_RUN",
+  "executable_path_search": [
+    "zap.bat",
+    "zap.sh",
+    "zaproxy"
+  ],
+  "executable_found": false,
+  "standard_directories_searched": [
+    "C:/Program Files",
+    "C:/Program Files (x86)",
+    "C:/Users/karth/AppData/Local/Programs"
+  ],
+  "installation_found": false,
+  "docker_cli_available": true,
+  "docker_engine_available": false,
+  "docker_error": "docker_engine named pipe not found; Docker config read also reported access denied",
+  "protocol": "../zap/PROTOCOL.md",
+  "comparison": "../zap/comparison.json",
+  "limitations": "PATH and standard installation directories checked; no exhaustive whole-disk search. No installation attempted and no live ZAP results fabricated."
+}

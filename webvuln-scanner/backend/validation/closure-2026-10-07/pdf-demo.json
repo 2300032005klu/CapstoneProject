@@ -1,0 +1,33 @@
+{
+  "checked_at": "2026-10-07T15:41:35.703607+00:00",
+  "scan_id": 1,
+  "scan_name": "Final controlled validation",
+  "target": "http://127.0.0.1:62215/",
+  "findings": 6,
+  "finding_types": [
+    "Broken Object-Level Authorization",
+    "Reflected XSS",
+    "SQL Injection"
+  ],
+  "severity": [
+    "High"
+  ],
+  "all_remediation_present": true,
+  "owner_status": 200,
+  "other_owner_status": 404,
+  "unauthenticated_status": 401,
+  "content_type": "application/pdf",
+  "content_disposition": "attachment; filename=\"vulnerability-scan-1.pdf\"",
+  "pdf_sha256": "6f9b5f1f8cdd110cbe7de5f7ecf8e508feabc46183588d4608ba22515abe492c",
+  "browser_flow": "Observed login, scan completion, Scan History, View results, Download PDF; browser exposed blob link vulnerability-scan-1.pdf after click.",
+  "browser_save": "PENDING: in-app browser download event timed out after 12 seconds. API copy is not browser-save proof.",
+  "manual_pdf_action": "Click Download PDF, save the file, open it and verify the correct scan information.",
+  "pdf_pages": 4,
+  "content_verified": true,
+  "rendered_pages_inspected": 4,
+  "render_diagnostics": [
+    "No display font for 'Symbol'",
+    "No display font for 'ArialUnicode'"
+  ],
+  "render_result": "All four pages readable; no clipped or overlapping text observed."
+}

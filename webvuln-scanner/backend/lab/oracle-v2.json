@@ -1,0 +1,164 @@
+[
+  {
+    "case_id": "TEST-AC-01",
+    "module": "access",
+    "path": "/ac/vulnerable/2",
+    "finding_type": "Broken Object-Level Authorization",
+    "expected_vulnerable": true,
+    "reason": "Authenticated user 1 can read user 2's fixed private resource without an ownership check.",
+    "expected_severity": "High"
+  },
+  {
+    "case_id": "TEST-AC-02",
+    "module": "access",
+    "path": "/ac/safe/2",
+    "finding_type": "Broken Object-Level Authorization",
+    "expected_vulnerable": false,
+    "reason": "The server checks resource ownership and returns 403 to user 1 for resource 2.",
+    "expected_severity": null
+  },
+  {
+    "case_id": "TEST-AC-03",
+    "module": "access",
+    "path": "/ac/redirect/2",
+    "finding_type": "Broken Object-Level Authorization",
+    "expected_vulnerable": false,
+    "reason": "A cross-user read redirects to login without returning private data.",
+    "expected_severity": null
+  },
+  {
+    "case_id": "TEST-AC-04",
+    "module": "access",
+    "path": "/ac/redacted/2",
+    "finding_type": "Broken Object-Level Authorization",
+    "expected_vulnerable": false,
+    "reason": "A cross-user HTTP 200 response exposes only public fields and omits protected content.",
+    "expected_severity": null
+  },
+  {
+    "case_id": "TEST-AC-05",
+    "module": "access",
+    "path": "/ac/details/2",
+    "finding_type": "Broken Object-Level Authorization",
+    "expected_vulnerable": true,
+    "reason": "A second resource route omits server-side ownership checks.",
+    "expected_severity": "High"
+  },
+  {
+    "case_id": "TEST-AC-06",
+    "module": "access",
+    "path": "/ac/notfound/2",
+    "finding_type": "Broken Object-Level Authorization",
+    "expected_vulnerable": false,
+    "reason": "A cross-user resource read returns HTTP 404 and no private data.",
+    "expected_severity": null
+  },
+  {
+    "case_id": "TEST-INJ-01",
+    "module": "sqli",
+    "path": "/inj/vulnerable",
+    "finding_type": "SQL Injection",
+    "expected_vulnerable": true,
+    "reason": "The POST parameter is concatenated into a real SQLite statement.",
+    "expected_severity": "High"
+  },
+  {
+    "case_id": "TEST-INJ-02",
+    "module": "sqli",
+    "path": "/inj/safe",
+    "finding_type": "SQL Injection",
+    "expected_vulnerable": false,
+    "reason": "The same POST parameter uses SQLite parameter binding.",
+    "expected_severity": null
+  },
+  {
+    "case_id": "TEST-INJ-03",
+    "module": "sqli",
+    "path": "/inj/generic",
+    "finding_type": "SQL Injection",
+    "expected_vulnerable": false,
+    "reason": "Quote input returns only a generic application error; it never reaches a SQL statement.",
+    "expected_severity": null
+  },
+  {
+    "case_id": "TEST-INJ-04",
+    "module": "sqli",
+    "path": "/inj/response",
+    "finding_type": "SQL Injection",
+    "expected_vulnerable": false,
+    "reason": "Input changes the normal JSON response length without SQL execution.",
+    "expected_severity": null
+  },
+  {
+    "case_id": "TEST-INJ-05",
+    "module": "sqli",
+    "path": "/inj/like",
+    "finding_type": "SQL Injection",
+    "expected_vulnerable": true,
+    "reason": "Input is concatenated into a real SQLite LIKE expression.",
+    "expected_severity": "High"
+  },
+  {
+    "case_id": "TEST-INJ-06",
+    "module": "sqli",
+    "path": "/inj/baseline",
+    "finding_type": "SQL Injection",
+    "expected_vulnerable": false,
+    "reason": "A static maintenance database error occurs for benign and probe requests; no input reaches SQL.",
+    "expected_severity": null
+  },
+  {
+    "case_id": "TEST-XSS-01",
+    "module": "xss",
+    "path": "/xss/vulnerable",
+    "finding_type": "Reflected XSS",
+    "expected_vulnerable": true,
+    "reason": "User input is interpolated into an HTML element without escaping.",
+    "expected_severity": "High"
+  },
+  {
+    "case_id": "TEST-XSS-02",
+    "module": "xss",
+    "path": "/xss/safe",
+    "finding_type": "Reflected XSS",
+    "expected_vulnerable": false,
+    "reason": "HTML escaping is applied to every reflected input value.",
+    "expected_severity": null
+  },
+  {
+    "case_id": "TEST-XSS-03",
+    "module": "xss",
+    "path": "/xss/inert",
+    "finding_type": "Reflected XSS",
+    "expected_vulnerable": false,
+    "reason": "The reflected value is escaped inside a textarea, a text-only context.",
+    "expected_severity": null
+  },
+  {
+    "case_id": "TEST-XSS-04",
+    "module": "xss",
+    "path": "/xss/attribute",
+    "finding_type": "Reflected XSS",
+    "expected_vulnerable": false,
+    "reason": "Attribute output uses quote-aware HTML escaping.",
+    "expected_severity": null
+  },
+  {
+    "case_id": "TEST-XSS-05",
+    "module": "xss",
+    "path": "/xss/plain",
+    "finding_type": "Reflected XSS",
+    "expected_vulnerable": false,
+    "reason": "Angle brackets are removed and the remaining value is HTML escaped.",
+    "expected_severity": null
+  },
+  {
+    "case_id": "TEST-XSS-06",
+    "module": "xss",
+    "path": "/xss/nested",
+    "finding_type": "Reflected XSS",
+    "expected_vulnerable": true,
+    "reason": "Raw input is interpolated into a nested section/div HTML context.",
+    "expected_severity": "High"
+  }
+]

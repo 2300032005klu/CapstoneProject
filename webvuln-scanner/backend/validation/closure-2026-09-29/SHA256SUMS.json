@@ -1,0 +1,21 @@
+{
+  "demo-report-api.pdf": "d5cf2314a6b6274b78e345a4a435ca4d8deb98e175cb4db11ee49debf4301775",
+  "demo-report-text.txt": "f1265250a6037d1494323618764ac6cdfb9362b6e50c512038104860c00869ae",
+  "environment.json": "d6b9885a0296ed2793336dd22d993ef97a53f1250e25780b1f87b6cd77803b2d",
+  "fixture-http.json": "b5f24be68b4f854ccdd0807bd74fb432b5546928d91ffc4cf2aabf3d18bd6370",
+  "frontend-build.log": "8fd0d92fa4a90ba7093da4d5d4092e985ffb1ad50b1bd603608e5c71b598aaba",
+  "frontend-tests.log": "d8d1549962061eded642b8ae88e1a2ffed5201d2188bd1b84733ef9363a53a0e",
+  "hardware-memory.json": "6e2f235ab866dc19c33bd9621977f275aca694db10d50dde6df53dc431c20b04",
+  "pdf-demo.json": "191a97b770ac59a4e504840dc32602d02ec8cebf7868a355ae0a65077434f56b",
+  "pdf-page-1.png": "b8c0fbd3949f848f3b9ce6b4d3105ecda5ab48864381b86edeb93acc404eeeaf",
+  "pdf-page-2.png": "54049c3063613b35c9c6df8113ae298ed86fcf61c9ee674aae68a569c8de7af8",
+  "pdf-page-3.png": "ec2873e5ad74b943eb5f314e53dc81eb50022793a9538dce39ca9463460e5de4",
+  "pdf-page-4.png": "c9f1acb1aaeeda5802702f275fc735cfa26062bfb2fb15d9957627e6420f9a27",
+  "pytest-output.log": "533611ead219911504a7a6245a909d99088d5b6b376dcca68485f59f3496f0d4",
+  "pytest-results.xml": "dfae85ca5f40eac8e3c0a5d0be42f6779138297702ef940f43edd481973acc5c",
+  "README.md": "e8a46c20b2bfd6b03c1c5583bf30bd329071ea1b878c4b231bd4a9ffd233ef0d",
+  "review-package-check.json": "e836b024ad5bde5c68f97b334a76f856eae2b726bec536c85fb4da8afc7aed85",
+  "services.json": "740fbb2690f07fa7e8ca2e89a2223480d7a2b185159ef063c504f3071007bbdc",
+  "test-summary.json": "1cdebb984950eec57b7e650e60653a432b605c2e198b95db097f8fe39dde2e4c",
+  "zap-availability.json": "71ebeb256bc08739ece950cabf53533294fa7cb95dad373740141c331d8e6fd9"
+}

@@ -1,0 +1,369 @@
+{
+  "listScripts": [
+    {
+      "engine": "Graal.js",
+      "name": "fixture-session",
+      "description": "",
+      "type": "httpsender",
+      "error": "false",
+      "enabled": "true"
+    },
+    {
+      "engine": "Graal.js",
+      "name": "OAST Get BOAST Servers.js",
+      "description": "This script lists the details of all registered BOAST Servers.",
+      "type": "standalone",
+      "error": "false"
+    },
+    {
+      "engine": "Graal.js",
+      "name": "OAST Get Interactsh Payloads.js",
+      "description": "This script demonstrates how to get Interactsh payloads in scripts.",
+      "type": "standalone",
+      "error": "false"
+    },
+    {
+      "engine": "Null",
+      "name": "display.css",
+      "description": "",
+      "type": "hud",
+      "error": "false"
+    },
+    {
+      "engine": "Null",
+      "name": "display.html",
+      "description": "",
+      "type": "hud",
+      "error": "false"
+    },
+    {
+      "engine": "Null",
+      "name": "display.js",
+      "description": "",
+      "type": "hud",
+      "error": "false"
+    },
+    {
+      "engine": "Null",
+      "name": "drawer.css",
+      "description": "",
+      "type": "hud",
+      "error": "false"
+    },
+    {
+      "engine": "Null",
+      "name": "drawer.html",
+      "description": "",
+      "type": "hud",
+      "error": "false"
+    },
+    {
+      "engine": "Null",
+      "name": "drawer.js",
+      "description": "",
+      "type": "hud",
+      "error": "false"
+    },
+    {
+      "engine": "Null",
+      "name": "growlerAlerts.html",
+      "description": "",
+      "type": "hud",
+      "error": "false"
+    },
+    {
+      "engine": "Null",
+      "name": "growlerAlerts.js",
+      "description": "",
+      "type": "hud",
+      "error": "false"
+    },
+    {
+      "engine": "Null",
+      "name": "i18n.js",
+      "description": "",
+      "type": "hud",
+      "error": "false"
+    },
+    {
+      "engine": "Null",
+      "name": "libraries/alertify.js",
+      "description": "",
+      "type": "hud",
+      "error": "false"
+    },
+    {
+      "engine": "Null",
+      "name": "libraries/localforage.min.js",
+      "description": "",
+      "type": "hud",
+      "error": "false"
+    },
+    {
+      "engine": "Null",
+      "name": "libraries/spectre-icons.css",
+      "description": "",
+      "type": "hud",
+      "error": "false"
+    },
+    {
+      "engine": "Null",
+      "name": "libraries/spectre.css",
+      "description": "",
+      "type": "hud",
+      "error": "false"
+    },
+    {
+      "engine": "Null",
+      "name": "libraries/vue-i18n.js",
+      "description": "",
+      "type": "hud",
+      "error": "false"
+    },
+    {
+      "engine": "Null",
+      "name": "libraries/vue.js",
+      "description": "",
+      "type": "hud",
+      "error": "false"
+    },
+    {
+      "engine": "Null",
+      "name": "management.css",
+      "description": "",
+      "type": "hud",
+      "error": "false"
+    },
+    {
+      "engine": "Null",
+      "name": "management.html",
+      "description": "",
+      "type": "hud",
+      "error": "false"
+    },
+    {
+      "engine": "Null",
+      "name": "management.js",
+      "description": "",
+      "type": "hud",
+      "error": "false"
+    },
+    {
+      "engine": "Null",
+      "name": "panel.css",
+      "description": "",
+      "type": "hud",
+      "error": "false"
+    },
+    {
+      "engine": "Null",
+      "name": "panel.html",
+      "description": "",
+      "type": "hud",
+      "error": "false"
+    },
+    {
+      "engine": "Null",
+      "name": "panel.js",
+      "description": "",
+      "type": "hud",
+      "error": "false"
+    },
+    {
+      "engine": "Null",
+      "name": "serviceworker.js",
+      "description": "",
+      "type": "hud",
+      "error": "false"
+    },
+    {
+      "engine": "Null",
+      "name": "target/inject.js",
+      "description": "",
+      "type": "hud",
+      "error": "false"
+    },
+    {
+      "engine": "Null",
+      "name": "target/injectionHtml.html",
+      "description": "",
+      "type": "hud",
+      "error": "false"
+    },
+    {
+      "engine": "Null",
+      "name": "tools/activeScan.js",
+      "description": "",
+      "type": "hud",
+      "error": "false"
+    },
+    {
+      "engine": "Null",
+      "name": "tools/ajaxspider.js",
+      "description": "",
+      "type": "hud",
+      "error": "false"
+    },
+    {
+      "engine": "Null",
+      "name": "tools/attack.js",
+      "description": "",
+      "type": "hud",
+      "error": "false"
+    },
+    {
+      "engine": "Null",
+      "name": "tools/break.js",
+      "description": "",
+      "type": "hud",
+      "error": "false"
+    },
+    {
+      "engine": "Null",
+      "name": "tools/commonAlerts.js",
+      "description": "",
+      "type": "hud",
+      "error": "false"
+    },
+    {
+      "engine": "Null",
+      "name": "tools/history.js",
+      "description": "",
+      "type": "hud",
+      "error": "false"
+    },
+    {
+      "engine": "Null",
+      "name": "tools/htmlReport.js",
+      "description": "",
+      "type": "hud",
+      "error": "false"
+    },
+    {
+      "engine": "Null",
+      "name": "tools/hudErrors.js",
+      "description": "",
+      "type": "hud",
+      "error": "false"
+    },
+    {
+      "engine": "Null",
+      "name": "tools/pageAlertsHigh.js",
+      "description": "",
+      "type": "hud",
+      "error": "false"
+    },
+    {
+      "engine": "Null",
+      "name": "tools/pageAlertsInformational.js",
+      "description": "",
+      "type": "hud",
+      "error": "false"
+    },
+    {
+      "engine": "Null",
+      "name": "tools/pageAlertsLow.js",
+      "description": "",
+      "type": "hud",
+      "error": "false"
+    },
+    {
+      "engine": "Null",
+      "name": "tools/pageAlertsMedium.js",
+      "description": "",
+      "type": "hud",
+      "error": "false"
+    },
+    {
+      "engine": "Null",
+      "name": "tools/scope.js",
+      "description": "",
+      "type": "hud",
+      "error": "false"
+    },
+    {
+      "engine": "Null",
+      "name": "tools/showComments.js",
+      "description": "",
+      "type": "hud",
+      "error": "false"
+    },
+    {
+      "engine": "Null",
+      "name": "tools/showEnable.js",
+      "description": "",
+      "type": "hud",
+      "error": "false"
+    },
+    {
+      "engine": "Null",
+      "name": "tools/siteAlertsHigh.js",
+      "description": "",
+      "type": "hud",
+      "error": "false"
+    },
+    {
+      "engine": "Null",
+      "name": "tools/siteAlertsInformational.js",
+      "description": "",
+      "type": "hud",
+      "error": "false"
+    },
+    {
+      "engine": "Null",
+      "name": "tools/siteAlertsLow.js",
+      "description": "",
+      "type": "hud",
+      "error": "false"
+    },
+    {
+      "engine": "Null",
+      "name": "tools/siteAlertsMedium.js",
+      "description": "",
+      "type": "hud",
+      "error": "false"
+    },
+    {
+      "engine": "Null",
+      "name": "tools/siteTree.js",
+      "description": "",
+      "type": "hud",
+      "error": "false"
+    },
+    {
+      "engine": "Null",
+      "name": "tools/spider.js",
+      "description": "",
+      "type": "hud",
+      "error": "false"
+    },
+    {
+      "engine": "Null",
+      "name": "tools/toggleScript.js",
+      "description": "",
+      "type": "hud",
+      "error": "false"
+    },
+    {
+      "engine": "Null",
+      "name": "tools/utils/alertUtils.js",
+      "description": "",
+      "type": "hud",
+      "error": "false"
+    },
+    {
+      "engine": "Null",
+      "name": "tools/websockets.js",
+      "description": "",
+      "type": "hud",
+      "error": "false"
+    },
+    {
+      "engine": "Null",
+      "name": "utils.js",
+      "description": "",
+      "type": "hud",
+      "error": "false"
+    }
+  ]
+}

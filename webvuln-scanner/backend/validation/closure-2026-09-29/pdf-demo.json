@@ -1,0 +1,42 @@
+{
+  "checked_at": "2026-09-29T03:44:05.556667+00:00",
+  "status": "PARTIAL",
+  "scan_id": 1,
+  "scan_name": "Closure PDF verification 2026-09-29",
+  "target": "http://127.0.0.1:62226",
+  "scan_status": "COMPLETED",
+  "findings": 6,
+  "pages": 13,
+  "forms": 12,
+  "requests": 193,
+  "browser_login": "PASS",
+  "browser_pdf_request": "PASS",
+  "browser_save_link_filename": "cyber19-scan-1.pdf",
+  "browser_data_url_length": 11000,
+  "browser_data_url_prefix": "data:application/pdf;base64,JVBERi0xLjQKJZOMi54g",
+  "browser_html_identity_and_six_findings": "PASS",
+  "api_owner_pdf_status": 200,
+  "api_other_owner_pdf_status": 404,
+  "api_no_auth_pdf_status": 401,
+  "api_pdf_bytes": 8227,
+  "api_pdf_sha256": "d5cf2314a6b6274b78e345a4a435ca4d8deb98e175cb4db11ee49debf4301775",
+  "saved_api_copy": "demo-report-api.pdf",
+  "browser_disk_save_status": "PENDING",
+  "browser_disk_save_detail": "In-app browser downloadMedia on visible Save PDF link timed out after 10 seconds; no saved file confirmed. API copy is not proof of browser download.",
+  "manual_step": "FINAL_DEMO_CHECKLIST.md step 16",
+  "pdf_pages": 4,
+  "pdf_content_checks": {
+    "Closure PDF verification 2026-09-29": true,
+    "http://127.0.0.1:62226": true,
+    "Reflected XSS": true,
+    "SQL Injection": true,
+    "Broken Object-Level Authorization": true,
+    "Remediation": true
+  },
+  "pdf_visual_review": "PASS: all four pages rendered and inspected; no clipping or overlap observed. A finding continues across pages 2 and 3.",
+  "render_warnings": [
+    "Poppler reported missing display font Symbol",
+    "Poppler reported missing display font ArialUnicode"
+  ],
+  "browser_saved_file_confirmed": false
+}

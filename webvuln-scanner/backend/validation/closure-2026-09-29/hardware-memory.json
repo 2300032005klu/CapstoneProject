@@ -1,0 +1,5 @@
+{
+  "status": "PENDING",
+  "total_physical_memory_bytes": null,
+  "reason": "Win32_ComputerSystem query returned Access denied; no elevated query attempted. Hardware equivalence not established."
+}

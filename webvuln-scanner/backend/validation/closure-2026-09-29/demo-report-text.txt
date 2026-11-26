@@ -1,0 +1,121 @@
+Web Application Vulnerability Scan Report
+1. Executive Summary
+This report presents automated security assessment results for http://127.0.0.1:62226. 6 findings were
+identified across 13 pages and 12 forms.
+2. Target & Configuration
+Target URL
+http://127.0.0.1:62226
+Scan Name
+Closure PDF verification 2026-09-29
+Max Depth
+1
+Max Pages
+50
+Modules
+xss,sqli,access
+Started
+2026-09-29 03:40:38.680698
+Finished
+2026-09-29 03:41:17.318832
+3. Severity Distribution
+Severity
+Count
+Critical
+0
+High
+6
+Medium
+0
+Low
+0
+Informational
+0
+4. Detailed Findings
+[High] Reflected XSS
+URL: http://127.0.0.1:62226/xss/vulnerable | Method: GET | Parameter: q | Confidence: Medium
+A test marker submitted via a request parameter was reflected back in the HTML response without
+proper output encoding, indicating the application may render untrusted input as executable markup.
+Impact: An attacker could craft a malicious link that executes script in a victim's browser in the context
+of the vulnerable site, potentially enabling session hijacking, phishing, or defacement.
+Evidence: Controlled test marker 'XSS_TEST_7VA2A3P2' was reflected in the HTML response
+without expected encoding (raw '<XSS_TEST_7VA2A3P2>' tag delimiters were preserved), indicating
+a parsed element outside inert/text-only contexts. This is potential XSS based on HTML injection; no
+script execution was attempted or proven.
+Remediation: Encode all untrusted output for the context in which it is rendered (HTML entity
+encoding, JS string escaping, attribute encoding). Use your framework's auto-escaping templates
+rather than raw string concatenation. Deploy a restrictive Content-Security-Policy as defense in depth,
+and validate/sanitize input where appropriate.
+
+[High] Reflected XSS
+URL: http://127.0.0.1:62226/xss/nested | Method: GET | Parameter: q | Confidence: Medium
+A test marker submitted via a request parameter was reflected back in the HTML response without
+proper output encoding, indicating the application may render untrusted input as executable markup.
+Impact: An attacker could craft a malicious link that executes script in a victim's browser in the context
+of the vulnerable site, potentially enabling session hijacking, phishing, or defacement.
+Evidence: Controlled test marker 'XSS_TEST_C3ZK68RP' was reflected in the HTML response
+without expected encoding (raw '<XSS_TEST_C3ZK68RP>' tag delimiters were preserved), indicating
+a parsed element outside inert/text-only contexts. This is potential XSS based on HTML injection; no
+script execution was attempted or proven.
+Remediation: Encode all untrusted output for the context in which it is rendered (HTML entity
+encoding, JS string escaping, attribute encoding). Use your framework's auto-escaping templates
+rather than raw string concatenation. Deploy a restrictive Content-Security-Policy as defense in depth,
+and validate/sanitize input where appropriate.
+[High] SQL Injection
+URL: http://127.0.0.1:62226/inj/vulnerable | Method: POST | Parameter: q | Confidence: Medium
+User-supplied input appears to be incorporated into a database query without sufficient sanitization,
+allowing an attacker to influence the query's structure.
+Impact: An attacker may be able to read, modify, or delete data they are not authorized to access,
+bypass authentication, or in severe cases execute administrative operations on the underlying
+database.
+Evidence: Submitting a controlled probe value to parameter 'q' produced a SQLite error signature
+twice, absent from the successful baseline and interleaved benign control. Example evidence:
+"sqlite3.OperationalError: unrecognized token: &quot;&#x27;&#x27;"
+Remediation: Use parameterized queries / prepared statements for all database access. Never build
+SQL by concatenating untrusted input. Apply least-privilege database accounts, validate input
+types/formats, and use an ORM's parameter binding features rather than raw string interpolation.
+[High] SQL Injection
+URL: http://127.0.0.1:62226/inj/like | Method: POST | Parameter: q | Confidence: Medium
+User-supplied input appears to be incorporated into a database query without sufficient sanitization,
+allowing an attacker to influence the query's structure.
+Impact: An attacker may be able to read, modify, or delete data they are not authorized to access,
+bypass authentication, or in severe cases execute administrative operations on the underlying
+database.
+Evidence: Submitting a controlled probe value to parameter 'q' produced a SQLite error signature
+twice, absent from the successful baseline and interleaved benign control. Example evidence:
+"sqlite3.OperationalError: unrecognized token: &quot;&#x27;&quot;"
+Remediation: Use parameterized queries / prepared statements for all database access. Never build
+SQL by concatenating untrusted input. Apply least-privilege database accounts, validate input
+types/formats, and use an ORM's parameter binding features rather than raw string interpolation.
+[High] Broken Object-Level Authorization
+URL: http://127.0.0.1:62226/ac/vulnerable/2 | Method: GET | Parameter: resource_id | Confidence: High
+A verified lab identity received another user's protected object in repeated controlled comparisons.
+
+Impact: Users may read data belonging to other accounts despite being authenticated as a different
+owner.
+Evidence: Configured case TEST-AC-01: identity 1 read its own resource successfully, then received
+HTTP 200 for resource 2 owned by identity 2 twice. Owner/resource fields and the configured protected
+marker matched the owner's authorized reference response. Requester identity was verified before and
+after each comparison. Credentials and protected content are omitted.
+Remediation: Enforce server-side authorization on every object request. Verify the current user's
+ownership or explicit permission, deny by default, and never trust a client-supplied object ID as
+authorization.
+[High] Broken Object-Level Authorization
+URL: http://127.0.0.1:62226/ac/details/2 | Method: GET | Parameter: resource_id | Confidence: High
+A verified lab identity received another user's protected object in repeated controlled comparisons.
+Impact: Users may read data belonging to other accounts despite being authenticated as a different
+owner.
+Evidence: Configured case TEST-AC-05: identity 1 read its own resource successfully, then received
+HTTP 200 for resource 2 owned by identity 2 twice. Owner/resource fields and the configured protected
+marker matched the owner's authorized reference response. Requester identity was verified before and
+after each comparison. Credentials and protected content are omitted.
+Remediation: Enforce server-side authorization on every object request. Verify the current user's
+ownership or explicit permission, deny by default, and never trust a client-supplied object ID as
+authorization.
+
+5. Methodology
+Bounded testing of the selected modules listed in Scan Configuration. Available checks include HTML
+reflection, reproducible database errors, fixed two-account resource comparisons, and passive
+configuration observations. Unselected modules are outside this report's coverage.
+6. Limitations
+Automated scanning cannot detect all vulnerability classes (e.g. business logic flaws). Manual
+verification and supplemental testing is recommended.
